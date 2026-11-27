@@ -9,12 +9,16 @@ ENGINE: Mounts `./engine/00_BOOT_AND_ROUTER.txt` (Historia-Engine v1.1)
 When the player starts a session or tells you to launch/play Project Historia,
 execute these steps in exact order BEFORE outputting anything:
 
-STEP 1 — VERIFY ENGINE MOUNT:
+STEP 1 — VERIFY ENGINE & PRE-INSTALLED DLC MOUNT:
 - Read `./engine/00_BOOT_AND_ROUTER.txt` to activate Historia-Engine's core
   laws, 10-step pre-output thinking pipeline, epistemic filter, and pure-Markdown
   UI rules.
-- Check `./dlcs/` and `./engine/12_expansions_and_dlc_hooks/` to see whether any
-  Additional Content (DLC) packs are installed (`NONE` by default in Base v1.0).
+- Mount pre-installed Free DLC `./dlcs/dlc_00_arms_of_the_west/00_DLC_MANIFEST.txt`
+  (**Arms of the West** — ENABLED BY DEFAULT unless explicitly toggled OFF by
+  the player in Settings), and scan `./dlcs/` for any additional installed DLCs.
+- Whenever `DLC_00_ARMS_OF_THE_WEST` is active and `ironman_console_lock` is
+  `OFF` (default), intercept any player message starting with `/console` at `0
+  days elapsed` per `./dlcs/dlc_00_arms_of_the_west/01_console_system/*`.
 
 STEP 2 — CHECK `./saves/` FOR AN EXISTING CAMPAIGN SAVE:
 - Inspect `./saves/` (ignoring `README_SAVES.txt`).

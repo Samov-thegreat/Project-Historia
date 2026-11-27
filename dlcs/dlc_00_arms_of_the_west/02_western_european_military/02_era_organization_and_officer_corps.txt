@@ -1,0 +1,87 @@
+================================================================================
+DLC MODULE: 02_western_european_military/02_era_organization_and_officer_corps.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+================================================================================
+
+[1] SHARED WESTERN EUROPEAN LAND EVOLUTION ACROSS SIX HISTORICAL EPOCHS
+--------------------------------------------------------------------------------
+As a *Western European* (or inherited *European*) realm advances in `Technology
+Level` and `State Reach`, its land military evolves across six structural epochs:
+
+EPOCH I — CLASSICAL CITIZEN-LEGION & GERMANIC COMITATUS (`Tech Level 6–10`):
+- Citizen heavy infantry & manipular/cohort legions alongside oath-bound tribal
+  warbands (*comitatus*) and settled frontier *foederati*.
+
+EPOCH II — FEUDAL CHIVALRY, CASTELLANS & URBAN MILITIAS (`Tech Level 11–16`):
+- Warfare centers on armored mounted **Chivalric Retinues (*Lances Fourmies*)**
+  each comprising a knight, squire, coustillier, and mounted archers; owed for
+  limited feudal service days (*40-day service rule* unless paid *scutage*/wages!).
+- **Martial Tournaments & Jousts:** Rulers may sponsor tournaments to build
+  `Military Tradition`, prestige, and noble camaraderie—carrying real risk of
+  maiming or killing participating nobles, heirs, or kings (like Henry II of
+  France in 1559!).
+- **Urban Guild Militias:** Wealthy Flemish, Italian, and German communes field
+  disciplined crossbow, pike, and halberd guild formations capable of humbling
+  reckless chivalric charges in broken/wet terrain (Courtrai, Legnano, Morgarten).
+
+EPOCH III — ORDONNANCE, CONTRACT MERCENARIES & THE "MILITARY REVOLUTION" (`Tech Level 17–24`):
+- Permanent Crown heavy cavalry/gendarmerie (*Compagnies d'Ordonnance* model) +
+  **Pike-and-Shot** combined infantry formations (deep pike bastion squares ->
+  shallow Dutch/Swedish linear salvo brigades) + bronze/iron siege & field trains.
+- Skyrocketing fiscal cost of *trace italienne* sieges and mercenary payrolls
+  forces crowns to build **Fiscal-Military States** or face mutiny and bankruptcy!
+
+EPOCH IV — REGIMENTAL ABSOLUTISM & FLINTLOCK LINEAR WARFARE (`Tech Level 25–31`):
+- Permanent uniformed **Standing Line Regiments** housed in barracks rather than
+  billeted on civilians; socket bayonets fuse pike and shot into disciplined
+  three-rank volley lines; centralized **War Ministries & Supply Magazines**.
+
+EPOCH V — LEVÉE EN MASSE, CORPS D'ARMÉE & THE GENERAL STAFF (`Tech Level 32–43`):
+- **Autonomous Combined-Arms Army Corps** (infantry + cavalry + organic artillery
+  marching on parallel roads and concentrating on the sound of the guns!) ->
+  industrial railway mobilization, breechloaders/machine guns, and permanent
+  **General Staff (*Großer Generalstab*)** war-gaming, map bureaus, and reserve
+  timetables!
+
+EPOCH VI — MECHANIZED, AIR-LAND & ALLIANCE INTEROPERABILITY (`Tech Level 44–60+`):
+- Armored spearheads, motorized/mechanized infantry, tactical air-ground
+  integration (CAS/helicopters/ISR drones), standardized alliance logistics/calibers
+  (NATO STANAG style), and compact high-tech professional rapid-reaction forces.
+
+================================================================================
+[2] OFFICER CORPS POLITICS & COMMISSION SYSTEMS (`Officer_Ethos`)
+================================================================================
+Who leads your regiments determines BOTH how well they fight AND whose side the
+army takes in a domestic crisis! Every Western European army operates under one
+active `Officer_Ethos` law (changeable via military reform with real political fallout):
+
+1. **FEUDAL / ARISTOCRATIC BIRTHRIGHT MONOPOLY:**
+   - High nobility monopolizes command by blood (e.g., Ségur Ordinance requiring
+     four quarters of nobility!).
+   - *Upside:* `+15` High Nobility Loyalty; low officer salary cost; high personal
+     courage & shock elan.
+   - *Downside:* Blocks talented burgher/artillery/engineering officers; caps
+     `Army Professionalism` at `65%`; generals resist central War Ministry orders
+     and side with Aristocratic Frondes if noble privileges are threatened!
+
+2. **VENAL PURCHASE OF COMMISSIONS (*Purchase System*):**
+   - Wealthy nobles and rich gentry/burgher sons buy and sell captaincies and
+     colonelcies as private financial property (classic 17th–19th c. British /
+     Ancien Régime practice; commission value doubles as a retirement pension!).
+   - *Upside:* Raises cash for the Treasury; binds landed/propertied elites
+     firmly against radical revolution (low revolutionary mutiny risk!).
+   - *Downside:* Amateur commanders can buy regiments without combat skill;
+     abolishing Purchase requires **compensating officers in hard coin** or facing
+     furious parliamentary/officer revolt (like Britain's 1871 Cardwell struggle)!
+
+3. **MERITOCRATIC WAR ACADEMIES & GENERAL STAFF:**
+   - Entrance and promotion via competitive mathematics, engineering, logistics,
+     and battlefield merit (*École Militaire / Polytechnique / Kriegsakademie /
+     Sandhurst / West Point*), open to lesser gentry, burghers, and risen NCOs
+     (*"a marshal's baton in every soldier's knapsack"*).
+   - *Upside:* Unlocks `100% Army Professionalism`, peak artillery/siege/staff
+     competence, rapid doctrinal adaptation, and `+Knowledge` spillover.
+   - *Downside:* High academy & salary budget; angers displaced old aristocracy;
+     creates a proud professional officer caste that may launch a **Praetorian /
+     General Staff intervention** if civilian politicians bungle a existential war!

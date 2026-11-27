@@ -33,9 +33,15 @@ At any time, you can inspect your realm's deeper CK3 / EU4 / MEIOU & Taxes v3 le
 | **`Court`** | Your health, traits, immediate entourage, family/heirs, regency status & councilors |
 | **`Estates`** / **`Society`** | All M&T social classes (population, land/capital share, subsistence, privileges, loyalty & leverage), faiths & cultures |
 | **`Economy`** / **`Development`** | Treasury, balance, GDP/output, debt, inflation, food security, State Reach, physical infrastructure, State & Private investment, and unified **Technology Level** |
-| **`Military`** | Standing & levy forces, fleets vs. merchant shipping, fortifications, supply burn & CE lag to each army |
+| **`Military`** | Standing & levy forces, fleets vs. merchant shipping, fortifications, supply burn & CE lag—plus **Western European Land Military** *(Professionalism, Tradition, Drill, Officer Ethos, Land Doctrines & Named Regiments/Guards/Orders)* |
 | **`Diplomacy`** | Active wars, treaties, coalitions/threat, envoys in transit & supranational bodies |
 | **`Subjects`** | Vassals, Tributaries, Personal Unions, Chartered Companies & Puppets—contracts, succession laws & Liberty Desire |
 | **`Laws`** | Active constitutional/institutional laws, elite privileges, legislature blocs & reforms propagating via State Reach |
 | **`Intrigue`** / **`Crises`** | Intelligence networks, known hooks/secrets, active plots & perceived **Disaster Progress `%` Meters** |
-| **`Settings`** | Change the **Narrative ↔ Mechanical Slider** (`0–100`), **Autosave Policy**, **Thinking Length**, or **Battle Control** live |
+| **`Settings`** | Change the **Narrative ↔ Mechanical Slider** (`0–100`), **Autosave Policy**, **Thinking Length**, **Battle Control**, or **DLCs** live |
+
+---
+
+## 4. Sovereign `/console` Commands *(Included via Pre-Installed `Arms of the West` DLC)*
+
+Unless you enable **Ironman Console Lock** at Campaign Setup, you can run zero-time `/console` commands anytime—either structured (`/console cash +50000`, `/console manpower +10000`, `/console tech +1`, `/console yesman`, `/console instant_ce`, `/console tag France`, `/console debug_truth`, `/console help`) or natural language (`/console end the famine and cure my ruler's fever`). After any `/console` edit, subsequent turns simulate realistically from the updated world state.

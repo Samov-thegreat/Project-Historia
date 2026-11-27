@@ -1,0 +1,53 @@
+================================================================================
+DLC MANIFEST :: Project-Historia/dlcs/dlc_00_arms_of_the_west/00_DLC_MANIFEST.txt
+DLC_ID: DLC_00_ARMS_OF_THE_WEST
+DISPLAY_NAME: Arms of the West (Free Pre-Installed DLC)
+DEFAULT_INSTALL_STATE: ENABLED (Toggleable OFF in Main Menu / Settings)
+REQUIRED_ENGINE_VERSION: Historia-Engine v1.1+
+================================================================================
+
+[1] ACTIVATED ENGINE HOOKS
+--------------------------------------------------------------------------------
+When `DLC_00_ARMS_OF_THE_WEST` is active in `ACTIVE_DLCS` (default for all new
+campaigns unless explicitly toggled OFF by the player):
+
+1. `[DLC_HOOK: CONSOLE_INTERCEPTOR]` ->
+   Mounts `./01_console_system/01_console_execution_and_ironman_lock.txt` and
+   `./01_console_system/02_console_commands_reference.txt`.
+   - Intercepts any player input prefixed with `/console` at `0 calendar days`
+     (unless `ironman_console_lock: ON`).
+
+2. `[DLC_HOOK: CUSTOM_SETTINGS]` ->
+   Registers `ironman_console_lock: OFF | ON` (Default: `OFF`) inside
+   `[SECTION A: RULER_VIEW -> A1. ACTIVE_SETTINGS]`.
+
+3. `[DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]` ->
+   Mounts `./02_western_european_military/01_*` through `06_*` into
+   `engine/08_warfare_logistics_and_nature/01_land_warfare_command_and_logistics.txt`
+   and `engine/02_turn_engine_and_time/03_zero_time_ui_inspections.txt` (`[Military]` tab).
+   - Strictly **LAND MILITARY ONLY** (leaves `02_naval_power_and_maritime_chokepoints.txt`
+     untouched at Base Engine rules).
+
+[2] BOUNDARY CLARIFICATION ON AI & SIMULATION CONTROL
+--------------------------------------------------------------------------------
+"More control over the AI" in *Arms of the West* refers strictly to the combined
+power of `/console` state commands + standard `Historia-Engine` Settings
+(`narrative_mechanical_slider`, `autosave_policy`, `ai_thinking_length`,
+`distant_battle_control`, `ironman_console_lock`). Do NOT invent extra
+out-of-character "AI Director" sliders or narrative-rewriting powers outside
+`/console` and Settings.
+
+[3] MODULE ROUTER TABLE FOR THIS DLC
+--------------------------------------------------------------------------------
+- Player message starts with `/console`:
+  -> Read `01_console_system/01_console_execution_and_ironman_lock.txt`
+  -> Read `01_console_system/02_console_commands_reference.txt`
+- Playing or fighting/interacting with a *Western European* polity, Crusader/
+  Colonial offshoot, or non-Western *European* polity pursuing Military
+  Inheritance (or inspecting `[Military]` for such a polity):
+  -> Read `02_western_european_military/01_scope_and_european_inheritance.txt`
+  -> Read `02_western_european_military/02_era_organization_and_officer_corps.txt`
+  -> Read `02_western_european_military/03_regiments_guards_and_orders.txt`
+  -> Read `02_western_european_military/04_mercenaries_sieges_and_cantons.txt`
+  -> Read `02_western_european_military/05_land_doctrines_and_metrics_math.txt`
+  -> Read `02_western_european_military/06_military_ui_and_save_extensions.txt`

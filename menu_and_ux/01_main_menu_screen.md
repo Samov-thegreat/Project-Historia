@@ -31,6 +31,7 @@ Render this clean Markdown Main Menu when booting `00_PLAY_PROJECT_HISTORIA.txt`
 
 ---
 
-**Current Default Settings:** `Narrative-First Hybrid (Slider: 30)` · `Autosave: Every Turn` · `AI Thinking: Standard` · `Battle Control: Embodied Strict`
+**Current Default Settings:** `Narrative-First Hybrid (Slider: 30)` · `Autosave: Every Turn` · `AI Thinking: Standard` · `Battle Control: Embodied Strict` · `Console: Enabled (Ironman OFF)`  
+**Active Expansions:** `Arms of the West (Free DLC — Active)`
 
 *Select an option by number or name—or simply state the **date, nation, and ruler** you wish to play to jump straight in.*

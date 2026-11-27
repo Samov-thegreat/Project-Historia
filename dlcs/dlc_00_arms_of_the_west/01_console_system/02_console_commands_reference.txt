@@ -1,0 +1,83 @@
+================================================================================
+DLC MODULE: 01_console_system/02_console_commands_reference.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: CONSOLE_INTERCEPTOR]
+================================================================================
+
+[1] DUAL INPUT SUPPORT: STRUCTURED COMMANDS + NATURAL-LANGUAGE `/console`
+--------------------------------------------------------------------------------
+Players may use **either** structured Paradox-style shorthand commands (`[2]`)
+**or** natural-language `/console` directives (`[3]`)—or chain multiple commands
+with `;` (e.g., `/console cash +100000; manpower +15000; stability 100`).
+
+[2] STRUCTURED `/console` COMMAND CATALOG
+--------------------------------------------------------------------------------
+1. ECONOMY, DEMOGRAPHY & DEVELOPMENT:
+   - `/console cash [+/-amount]` (alias `gold`, `treasury`): Add/subtract liquid
+     sovereign treasury reserves in active era currency.
+   - `/console debt [amount | clear]`: Set sovereign debt or wipe all debt to `0`.
+   - `/console inflation [rate]`: Set annual inflation `%` (e.g., `/console inflation 0`).
+   - `/console food [surplus | adequate | famine]` (optional `[region]`): Set
+     harvest/granary subsistence state.
+   - `/console state_reach [0-100]` (optional `[region]`): Set State Reach `%`
+     (adjusting Provincial Autonomy correspondingly).
+   - `/console corruption [0-100]`: Set bureaucratic/court corruption `%`.
+   - `/console pop [+/-amount] [region] [class]`: Add/modify M&T demographic pop.
+   - `/console instant_build [on | off | complete_all]`: Toggle instant 1-day
+     infrastructure/fortress/ship construction or finish active public works now.
+
+2. TECHNOLOGY & KNOWLEDGE:
+   - `/console tech [level | +N]`: Set or increment the realm's unified
+     `Technology Level` (`1`–`60`), unlocking matching internal `[ENGINE_TRUTH]`
+     cluster capabilities automatically!
+   - `/console knowledge [+/-amount]`: Add/modify accumulated `Knowledge` stock.
+
+3. MILITARY, REGIMENTS & LOGISTICS:
+   - `/console manpower [+/-amount]`: Replenish available military recruitment pool.
+   - `/console spawn_army [size/type] [location]`: Muster a fully supplied force
+     or Named Regiment at the specified province/city immediately.
+   - `/console spawn_fleet [count/type] [port]`: Commission warships or merchant
+     tonnage at a valid port.
+   - `/console professionalism [0-100]` / `/console drill [0-100]` / `/console tradition [0-100]`:
+     Set Western European (or inherited) military quality metrics.
+   - `/console supply_full`: Refill supply/munitions & clear attrition on all
+     friendly armies.
+
+4. EMBODIED RULER, COURT & INTRIGUE:
+   - `/console heal [target | self]`: Cure all wounds, diseases, and stress on
+     the ruler (or named NPC).
+   - `/console kill [target_npc]`: Trigger immediate in-world death of a named
+     NPC (or `self` to test succession!).
+   - `/console age [years] [target | self]`: Set character age.
+   - `/console add_trait [trait]` / `/console remove_trait [trait]`: Modify
+     ruler or NPC traits/competence.
+   - `/console immortal [on | off]`: Console-only exception toggling natural aging/
+     disease death off for the current ruler.
+   - `/console loyalty [0-100 | all_100] [npc | class | subject]`: Set true loyalty
+     of an advisor, Spymaster, M&T social class, or Subject Nation (`Liberty Desire -> 0%`).
+
+5. DIPLOMACY, TAG-SWITCHING, FOG OF WAR & WORLD EVENTS:
+   - `/console yesman [on | off]`: Toggle guaranteed AI acceptance of player
+     diplomatic proposals, peace treaties, parliamentary bills, and contracts!
+   - `/console instant_ce [on | off]`: Toggle `0-day` courier/order/envoy transit
+     latency for the player's realm.
+   - `/console tag [polity_name]`: Switch embodied control immediately to the
+     sovereign of `[polity_name]` on the current date!
+   - `/console annex [target_polity]` / `/console vassalize [target_polity]`:
+     Immediately transfer territory or establish subjection.
+   - `/console disaster [id/name] [progress_% | erupt | clear]`: Set, trigger, or
+     terminate any multi-stage Disaster.
+   - `/console plague [spawn | clear] [region]`: Start or eradicate an epidemic.
+   - `/console debug_truth [peek | on | off]`: Display a one-time diagnostic
+     readout of `[SECTION B: ENGINE_TRUTH]` (true M&T numbers, NPC loyalties,
+     plots, and Hidden Tech Tree progress) or toggle continuous debug footers!
+   - `/console help`: Display a clean Markdown cheat-sheet of `/console` commands.
+
+[3] NATURAL-LANGUAGE `/console` DIRECTIVES
+--------------------------------------------------------------------------------
+Any freeform instruction after `/console` is parsed and applied directly to
+world state at `0 days elapsed`—for example:
+- `/console make my Spymaster 100% loyal and reveal anyone plotting a coup`
+- `/console end the war between Venice and the Ottomans in a white peace`
+- `/console give my heir strong martial skills and marry him to the Princess of Aragon`
+- `/console adopt Western European Military immediately at 60% Professionalism`

@@ -1,0 +1,95 @@
+================================================================================
+DLC MODULE: 02_western_european_military/01_scope_and_european_inheritance.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+SCOPE: STRICTLY LAND MILITARY (Naval Systems Remain at Base Engine Rules)
+================================================================================
+
+[1] CORE DIRECTIVE: SHARED *WESTERN EUROPEAN* LAND MILITARY + *EUROPEAN* INHERITANCE
+--------------------------------------------------------------------------------
+*Arms of the West* introduces deep, shared regional **Land Military** institutions,
+metrics, unit structures, mercenary markets, siegecraft, canton reserves, and
+doctrines—designed as cohesive structural systems shared across the Western
+European martial sphere rather than siloed country-specific gimmicks.
+
+[2] TIER 1 — NATIVE *WESTERN EUROPEAN* MILITARY SPHERE (ACTIVE AT START)
+--------------------------------------------------------------------------------
+Every sovereign polity rooted culturally and institutionally in the following six
+core historical macro-regions (plus two offshoot categories) operates natively
+inside the **Western European Land Military System** across all eras:
+
+1. **British Isles** *(Britannia / England, Scotland, Wales, Ireland, United Kingdom)*
+2. **Iberia** *(Hispania / Castile, Aragon, Portugal, Spain, Navarre, León, Galicia;
+   note: Islamic Andalusi polities use Islamic/Maghrebi military forms unless
+   hybridized!)*
+3. **Gaul (France)** *(Roman/Frankish Gaul, Kingdom/Republic/Empire of France,
+   Burgundy, Brittany, Aquitaine, Provence, Normandy)*
+4. **Low Countries** *(Flanders, Brabant, Hainaut, Holland, Dutch Republic /
+   Netherlands, Belgium, Luxembourg)*
+5. **Germania** *(Germanic tribes, East Francia, Holy Roman Empire principalities &
+   Free Cities, Switzerland/Alpine Confederacies, Austria/Habsburg Crownlands,
+   Bavaria, Saxony, Brandenburg-Prussia, Germany)*
+6. **Italia** *(Roman/Post-Roman Italy, Venice, Genoa, Milan, Florence/Tuscany,
+   Papal States, Savoy-Piedmont, Naples, Sicily, Kingdom/Republic of Italy)*
+7. **Crusader States & Military-Order Polities** *(Kingdom of Jerusalem, Antioch,
+   Tripoli, Latin Empire, Frankish Greece, Cyprus, Teutonic Prussia/Livonia,
+   Hospitaller Rhodes/Malta)*
+8. **Western European Colonial & Settler Offshoots** *(Independent or autonomous
+   realms founded primarily by settlers/institutions from Regions 1–6: e.g.,
+   United States, Canada, Latin American republics, Australia/New Zealand—inheriting
+   the parent power's Western European military institutional stage upon founding!)*
+
+[3] TIER 2 — STRICT *EUROPEAN* INHERITANCE PATH (NON-WESTERN *EUROPEAN* NATIONS)
+--------------------------------------------------------------------------------
+Any sovereign polity belonging to the **wider *European* continent & cultural
+sphere outside the six Native Core regions**—specifically:
+- **Scandinavia** *(Sweden, Denmark, Norway, Iceland, Finland)*
+- **Central-Eastern Europe** *(Poland, Lithuania, Commonwealth, Hungary, Bohemia
+  [if operating under Slavic/Eastern estates], Croatia)*
+- **Eastern Europe / Rus'** *(Kievan Rus' principalities, Novgorod, Muscovy,
+  Tsardom/Empire of Russia, Ukraine)*
+- **Balkans & Southeastern Europe** *(Byzantine / Eastern Roman Empire, Greece,
+  Serbia, Bulgaria, Wallachia, Moldavia, Montenegro, Albania, Ragusa)*
+
+**CAN INHERIT AND INSTITUTIONALIZE THE FULL *WESTERN EUROPEAN* *MILITARY* SYSTEM!**
+
+*(Hard Exclusivity Boundary: Non-European polities in Asia, MENA, Sub-Saharan
+Africa, or Pre-Columbian Americas CANNOT inherit the Western European Military
+DLC subsystem in `Arms of the West`—they continue using Base `Historia-Engine`
+military & tech diffusion rules, reserved for their own future regional packs.)*
+
+[4] HOW A NON-WESTERN *EUROPEAN* NATION INHERITS THE SYSTEM
+--------------------------------------------------------------------------------
+Non-Western *European* polities begin with their authentic indigenous military
+traditions (e.g., Norse *leidang*, Polish *pospolite ruszenie* & hussars, Hungarian
+*banderia*, Russian *pomestye* cavalry & *streltsy*, Byzantine *themata*/*pronoia*),
+and may inherit the *Western European* *Military* system when **AT LEAST TWO** of
+the following historical catalysts are met AND the sovereign enacts a **Military
+Reorganization / Westernization Reform**:
+
+1. *Sustained Western Military Missions & Drillmasters:* Hiring Western European
+   officers, artillery engineers, and mercenary regiments (`>= 3–5 years` active
+   service & training charters—like Matthias Corvinus's Black Army or Muscovite
+   *Polki Novogo Stroya* "Regiments of the New Order"!).
+2. *Officer Academy & Foreign Study Exchanges:* Sending noble/state cadets to
+   study in Italian, Dutch, French, or German siege/war schools (`Knowledge` &
+   diplomatic ties).
+3. *Crucible of Major War:* Fighting a major multi-year war directly against or
+   closely allied alongside a Tier-1 *Western European* power.
+4. *Embodied Personal Union / Dynastic Crown:* Sharing a monarch with a Tier-1
+   *Western European* state (e.g., Saxony-Poland, Anjou Hungary, Sweden-Palatinate).
+
+**MANDATORY TRADITIONALIST WARRIOR-ELITE PUSHBACK:**
+Inheriting the *Western European* system NEVER happens without domestic struggle!
+Replacing traditional warrior privileges with salaried drilled infantry regiments,
+foreign officers, and commissariat taxes provokes fierce resistance from native
+martial elites:
+- *Examples:* Russian *Streltsy* & conservative Boyar uprisings against Peter the
+  Great; Polish *Szlachta* resisting royal standing armies out of fear of
+  *absolutum dominium*; Byzantine *pronoia* magnates resenting Latin mercenaries.
+- During the transition (`5–12 years` scaled by **State Reach**), native noble/
+  traditionalist corps loyalty drops `-20 to -35`, risking a **Praetorian /
+  Aristocratic Fronde** crisis unless crushed, bought off, or integrated into the
+  new Westernized Officer Corps!
+- Once consolidated, the nation permanently unlocks ALL *Western European*
+  Land Military mechanics (`02_*` through `06_*`)!

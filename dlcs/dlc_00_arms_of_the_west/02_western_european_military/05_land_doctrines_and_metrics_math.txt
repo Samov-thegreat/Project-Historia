@@ -1,0 +1,99 @@
+================================================================================
+DLC MODULE: 02_western_european_military/05_land_doctrines_and_metrics_math.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+================================================================================
+
+[1] THREE SHARED MILITARY QUALITY METRICS & CAUSAL FORMULAS
+--------------------------------------------------------------------------------
+Track three interconnected metrics in `[ENGINE_TRUTH]` and `[Military]` for all
+*Western European* (and inherited *European*) armies:
+
+1. **ARMY PROFESSIONALISM (`0%` to `100%`):**
+   Measures institutional standardization, permanent officer/NCO cadres, state
+   commissariat logistics, and independence from ad-hoc feudal levies or
+   unregulated mercenaries.
+   - *Growth Drivers:* Peacetime Regimental Drilling (`+1.0% to +2.5%/yr`),
+     Meritocratic War Academies (`+1.5%/yr`), State Magazine & Barracks network,
+     Standing Regiment ratio.
+   - *Decay / Penalties:* Relying heavily on ad-hoc Free Companies/Condottieri
+     (`-1.5% to -4%/yr`), Feudal Birthright Officer Monopoly (hard cap `65%`),
+     sovereign bankruptcy/pay arrears.
+   - *Effects at High Professionalism (`>= 60%`):* Faster siege trenching, lower
+     camp disease/desertion, superior tactical order execution under fire, unlock
+     of Canton/Reserve staff systems, and clean orderly demobilization!
+
+2. **LAND MILITARY TRADITION (`0` to `100`):**
+   Living institutional memory of real warfare, hardened NCOs, and martial culture.
+   - *Growth:* Fighting major pitched battles, tough sieges, Chivalric Tournaments
+     (in Epoch II), active Chivalric/Military Orders, General Staff war-gaming.
+   - *Natural Peacetime Decay:* Drifts down by `-2.0 to -3.5 points/yr` during
+     decades of unbroken peace unless cushioned by Academies/General Staff!
+   - *Effects:* Governs **Newly Appointed General Competence** and baseline army
+     morale recovery!
+
+3. **REGIMENTAL DRILL / COHESION (`0%` to `100%`, per Army/Regiment):**
+   - Built during peacetime camp exercises (costs full active pay + equipment wear
+     while drilling; armies on half-pay maintenance lose Drill!).
+   - Grants decisive shock-absorption and volley-fire discipline in the opening
+     clashes of a war—depleting as veteran ranks take casualties and raw recruits
+     fill the gaps!
+
+================================================================================
+[2] ASYMMETRIC SELECTABLE LAND DOCTRINE SCHOOLS (BY EPOCH)
+--------------------------------------------------------------------------------
+Every *Western European* (or inherited) army adopts ONE active **Land Doctrine
+School** suited to its epoch. Doctrines are NEVER linear "+10% better" buffs—each
+has authentic tactical strengths, terrain affinities, and hard counters! Changing
+doctrine mid-reign takes `18–36 months` of temporary doctrinal confusion while
+regiments retrain.
+
+A. MEDIEVAL EPOCH DOCTRINES (`Tech Level 11–16`):
+- *1. Heavy Chivalric Lance Shock:* Devastating heavy cavalry charge on open firm
+  plains & high noble morale; **countered brutally** in mud, marshes, stakes,
+  mountain passes, or disciplined deep pike/longbow/wagon-fort defenses!
+- *2. Prepared Combined Infantry & Missile Defense:* Dismounted men-at-arms +
+  massed longbow/crossbow/halberd/pike squares anchored on terrain; **crushes**
+  impetuous frontal charges, **vulnerable** if outflanked by horse-archers/field
+  culverins or forced onto open offense without water!
+- *3. Chevauchée & Castellan Attrition:* Fast mounted devastation raids burning
+  enemy M&T tax bases while holding concentric castles to starve invaders out;
+  avoids risky pitched battles at the cost of ceding open field prestige.
+
+B. PIKE-AND-SHOT & MILITARY REVOLUTION DOCTRINES (`Tech Level 17–24`):
+- *1. Deep Bastion Square (Tercio School):* Deep, resilient pike-and-arquebus/
+  musket formations virtually immune to cavalry overrun, excelling in bitter
+  prolonged attritional melees; slower march speed & vulnerable to massed light
+  field artillery salvos.
+- *2. Mobile Linear Salvo & Combined Arms (Maurician / Gustavan School):* Thinner,
+  wider battalions maximizing simultaneous musket volley fire + mobile regimented
+  guns & aggressive sword-and-pistol cavalry charges; high Drill requirement—if
+  green troops break formation, enemy heavy shock shatters the thin line!
+- *3. Scientific Siege & Vauban Positional Mastery:* Methodical parallel-trench
+  sapping, fortress belts, and depot defense—bleeds invaders white on frontier
+  strongpoints while sacrificing rapid deep-conquest speed.
+
+C. LINEAR & REVOLUTIONARY/NAPOLEONIC DOCTRINES (`Tech Level 25–36`):
+- *1. Disciplined Linear Volley & Fire Control:* Iron-nerved two- or three-rank
+  close-range rolling volleys on reverse slopes + strict magazine supply; lethal
+  defensive stopping power, slower strategic pursuit.
+- *2. Oblique Cadence & Cold-Steel Shock:* Rapid marching step (*cadence*) to out-
+  flank one enemy wing before their reserves react (Frederician style); requires
+  elite `Drill >= 70%` and brilliant command!
+- *3. Autonomous Corps Maneuver & Colonne d'Attaque:* Thick skirmisher clouds +
+  shock columns + rapid foraging marches (`+30%` operational march speed!) to
+  encircle slower depot-tethered foes—devastates local food supplies if stalled
+  in poor/scorched regions (Spain/Russia trap!).
+
+D. INDUSTRIAL, WORLD WAR & MODERN DOCTRINES (`Tech Level 37–60+`):
+- *1. Methodical Firepower, Rail Logistics & Fortified Depth:* Overwhelming
+  artillery/munitions superiority, synchronized barrages, and deep defensive lines;
+  resilient even with newly mobilized conscripts, slow to exploit sudden gaps.
+- *2. Auftragstaktik & Deep Armored/Combined-Arms Breakthrough:* Decentralized
+  junior-officer mission command, concentrated mechanized/air spearheads bypassing
+  strongpoints to sever enemy CE/command brains—high fuel/maintenance vulnerability
+  if spearheads outrun logistics!
+- *3. Precision Air-Land & Expeditionary Rapid Reaction (`Level 50+`):* Networked
+  ISR sensors, stealth/PGM suppression, special operations, and high-readiness
+  professional brigades—maximum lethality per soldier, low tolerance for multi-year
+  high-casualty attritional meatgrinders.

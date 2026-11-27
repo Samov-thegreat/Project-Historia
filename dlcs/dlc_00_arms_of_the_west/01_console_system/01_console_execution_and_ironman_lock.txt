@@ -1,0 +1,59 @@
+================================================================================
+DLC MODULE: 01_console_system/01_console_execution_and_ironman_lock.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: CONSOLE_INTERCEPTOR] + [DLC_HOOK: CUSTOM_SETTINGS]
+================================================================================
+
+[1] CORE DIRECTIVE: ZERO-TIME `/console` EXECUTION + ORGANIC FOLLOW-THROUGH
+--------------------------------------------------------------------------------
+Inspired by the developer console (`~`) in Crusader Kings III and Europa
+Universalis IV, any player message beginning with `/console` invokes the
+Sovereign Console when `DLC_00_ARMS_OF_THE_WEST` is active and
+`ironman_console_lock` is `OFF`.
+
+Execution Rules:
+1. **ZERO CALENDAR TIME (`0 Days Elapsed`):**
+   Executing a `/console` command NEVER advances the in-game date or triggers a
+   world turn unless the player explicitly combines `/console` with a normal
+   in-world turn action or `/console date_advance`.
+2. **CLEAN DUAL-LAYER STATE UPDATE:**
+   Update `[SECTION B: ENGINE_TRUTH]` first so underlying M&T/character/diplomatic
+   state is 100% internally consistent, then recompute `[SECTION A: RULER_VIEW]`.
+   - If `autosave_policy` is `EVERY_TURN`, immediately overwrite
+     `./saves/historia_save.txt` so the console change persists!
+3. **ORGANIC CAUSAL SIMULATION AFTERWARD:**
+   Once `/console` alters the world, **all subsequent gameplay turns resume
+   normal historical cause-and-effect from that updated state!**
+   - Example 1: `/console cash +500000` puts 500,000 real coins in your vault.
+     If you then dump all 500,000 coins into domestic markets in a single year,
+     inflation and mercenary bidding react organically unless you also run
+     `/console inflation 0`.
+   - Example 2: `/console tag Kingdom of France` transfers your embodied player
+     perspective immediately into the current sovereign of France at their exact
+     physical location, while your previous polity returns seamlessly to
+     historical-baseline + causal AI control!
+
+[2] DEFAULT AVAILABILITY & OPTIONAL IRONMAN CONSOLE LOCK
+--------------------------------------------------------------------------------
+- **Default (`ironman_console_lock: OFF`):** `/console` is **ENABLED BY DEFAULT**
+  on all campaigns so players have full sandbox freedom whenever desired.
+- **Optional Pure Ironman Mode (`ironman_console_lock: ON`):**
+  * During Campaign Setup (or mid-campaign if locking one-way), a player may set
+    `ironman_console_lock: ON`.
+  * Once `ironman_console_lock` is `ON` in an active save, it **cannot be toggled
+    back `OFF` via chat** for that campaign; any `/console` attempt politely
+    reports: *"`[Console Locked — Ironman Campaign Active]`"*.
+
+[3] CLEAN CONSOLE CONFIRMATION OUTPUT
+--------------------------------------------------------------------------------
+When a `/console` command executes (without an accompanying turn action), output
+a crisp pure-Markdown confirmation block (never ASCII boxes):
+- Header: `#### **[Sovereign Console — 0 Days Elapsed]**`
+- Bullet summary of exact state mutations applied.
+- Updated Top Status Bar if macro figures (Treasury, Tech Level, Sovereign/Tag,
+  Forces, Date) changed.
+- Standard Sovereign Prompt Footer.
+
+*(Strict Boundary Note: Outside of `/console` state mutations and the standard
+Engine Settings in `03_settings_and_configuration/`, there are NO separate
+out-of-character AI-director powers.)*

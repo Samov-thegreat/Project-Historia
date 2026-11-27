@@ -1,0 +1,47 @@
+================================================================================
+DLC MODULE: 02_western_european_military/06_military_ui_and_save_extensions.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+================================================================================
+
+[1] PURE-MARKDOWN `[Military]` TAB EXTENSION (LAND ONLY — ZERO ASCII BOXES)
+--------------------------------------------------------------------------------
+When inspecting the zero-time `[Military]` UI Tab (or rendering turns at higher
+`narrative_mechanical_slider` settings) for a *Western European* realm—or a
+non-Western *European* realm that has inherited (or is actively reforming toward)
+the system—append these clean pure-Markdown sections to `[Military]`:
+
+### Section A — Western Land Military Institutions & Quality
+```markdown
+**Western Land Military Establishment** *(Status: Native Core | Inherited European | Reforming — XX%)*
+- **Army Professionalism:** ~XX% · **Land Tradition:** ~XX / 100 · **Mean Regimental Drill:** ~XX%
+- **Officer Corps Ethos:** [Aristocratic Birthright | Venal Commission Purchase | Meritocratic Academies & Staff]
+- **Active Land Doctrine:** [Epoch Doctrine Name] *(Strengths / Active Retraining Note if switching)*
+- **Supply & Mobilization System:** [Foraging/Contributions | State Magazine Depots] · [Feudal/Mercenary | Canton Districts | Trained Reserve Corps]
+```
+
+### Section B — Household Guards, Named Regiments & Military Orders Roster
+```markdown
+| Formation / Order | Type & Home Tie | Strength *(Est.)* | Veterancy & Honors | Perceived Disposition |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Guard / Regiment / Order Name]** | [Household Guard / Line Regt (Province) / Mercenary Co. / Chivalric Order] | [Headcount / Castles] | [Green -> Old Guard · Notable Battle Honors] | [Loyal / Arrears Grumbling / Proud / Autonomous] |
+```
+
+*(Note: Keep Naval fleets in their standard Base Engine `[Military]` table—`Arms
+of the West` modifies Land sections only, and continues enforcing Epistemic Fog
+of War on padded muster rolls or hidden coup plots!)*
+
+[2] SAVE FILE SCHEMA EXTENSIONS (`saves/historia_save.txt`)
+--------------------------------------------------------------------------------
+When `DLC_00_ARMS_OF_THE_WEST` is active:
+1. Header `ACTIVE_DLCS:` includes `DLC_00_ARMS_OF_THE_WEST`.
+2. Inside `[A1. ACTIVE_SETTINGS]`, store:
+   `ironman_console_lock: <OFF | ON>` (Default: `OFF`)
+3. Inside `[A6. KNOWN_MILITARY_DIPLOMACY_AND_SUBJECTS]`, store perceived Western
+   Land Military status (`western_mil_status`, `professionalism_est`, `tradition`,
+   `officer_ethos`, `active_land_doctrine`, `named_regiments_and_orders`, and
+   `active_mercenary_contracts`).
+4. Inside `[B5. TRUE_MILITARY_SUBJECTS_AND_WORLD_BASELINE]`, store true regiment
+   headcounts vs. colonel muster padding, true Household Guard / Mercenary Captain
+   loyalty, active `yesman` / `instant_ce` / `immortal` console flags (if toggled
+   on by player), and European AI powers' own Western military doctrine states.

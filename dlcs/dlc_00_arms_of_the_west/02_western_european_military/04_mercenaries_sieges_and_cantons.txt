@@ -1,0 +1,75 @@
+================================================================================
+DLC MODULE: 02_western_european_military/04_mercenaries_sieges_and_cantons.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+================================================================================
+
+[1] THE EUROPEAN CONTRACT MERCENARY MARKET (`Tech Level 13–31`)
+--------------------------------------------------------------------------------
+Between the decline of unpaid feudal service and the triumph of mass national
+conscription, Western European land warfare runs heavily on **Named Military
+Enterprisers & Contract Companies** (*Free Companies / Routiers*, Italian
+*Condottieri* *condotte*, Swiss Canton Pike Capitulations, German *Landsknecht*
+colonels, Scottish/Irish *Wild Geese*, and 18th-century Princely *Subsidientruppen*
+like Hesse-Kassel):
+
+1. CONTRACT NEGOTIATION (`Condotta` / Capitulation Terms):
+   - Hired by named Captain/Colonel for a specified campaign term, upfront
+     *muster-money* (*Laufgeld*), monthly wage rate, and pillage/ransom rights.
+   - Zero domestic M&T peasant farm labor lost when hired from abroad!
+2. DISTINCTIVE MERCENARY RISKS & BEHAVIORS:
+   - **Outbidding & Side-Switching:** If pay falls `>= 2 months` in arrears or a
+     richer rival offers double wages via covert envoys, opportunistic *condottieri*
+     or free bands may stall campaigns ("bloodless maneuvers" to prolong contracts!)
+     or switch sides outright!
+   - **Kin & Sovereign Clauses:** Official Swiss/Princely capitulations often
+     forbid fighting directly against fellow canton countrymen or their home liege
+     ("No money, no Swiss"—*Point d'argent, point de Suisse*!).
+   - **The Peace & Arrears Nightmare (*Routiers / Écorcheurs / Mutinies*):**
+     When a war ends or the Treasury goes bankrupt (`Disaster 01`), unpaid or
+     abruptly discharged mercenary bands DO NOT evaporate peacefully—they seize
+     castles/towns, extort *patis* protection money from your own provinces, sack
+     rich cities (like Antwerp 1576!), and devastate M&T rural subsistence until
+     paid off, shipped to a foreign war, or crushed by royal troops!
+
+[2] THE WESTERN FORTIFICATION & SIEGE ENGINEERING RACE
+--------------------------------------------------------------------------------
+Track regional fortress architecture against contemporary artillery:
+1. *High Vertical Stone Curtain & Concentric Castles (`Level 13–17`):* Nearly
+   impervious to storming; starved out over months—UNTIL wheeled bronze siege
+   bombards (`Level 18`, Charles VIII's 1494 Italian shock!) shatter tall thin
+   stone walls in days!
+2. *Trace Italienne / Bastioned Star Fortresses (`Level 19–30`):* Sunk low into
+   earth-backed brick glacis with interlocking angled bastion flanking fire.
+   - **Cost & Strategic Effect:** Monumentally expensive to build and maintain,
+     yet slows invading armies to grueling multi-month **Vauban-style parallel
+     trench sapping**, mining/counter-mining, and typhus-ridden winter blockades
+     (Dutch Revolt / Flanders "cockpit of Europe"!).
+3. *Detached Polygonal Ring Forts & Ferro-Concrete Bunker Belts (`Level 35–45`):*
+   Designed against rifled high-explosive siege howitzers (*Liège/Verdun/Maginot*)—
+   formidable frontally, vulnerable to strategic flank bypass if adjacent borders
+   are left unfortified!
+
+[3] WAR COMMISSARIATS, SUPPLY MAGAZINES & CANTON RESERVES
+--------------------------------------------------------------------------------
+1. FORAGING / "CONTRIBUTIONS" VS. STATE SUPPLY MAGAZINES:
+   - *Contribution / Predatory Foraging System* (Wallenstein / Thirty Years' War
+     style): Army extracts cash and grain at sword-point from occupied/neutral
+     districts—slashing Crown war costs while inflicting catastrophic `30–60%`
+     M&T demographic & infrastructure devastation and uniting locals in guerrilla
+     hatred!
+   - *State Magazine, Bakery & Wagon-Train System* (Louvois / Le Tellier / 18th-c.
+     Commissariat style): High Treasury cost for pre-stocked frontier depots and
+     field ovens; slashes desertion, boosts `Army Professionalism`, and preserves
+     occupied provinces intact for future tax extraction, while tethering armies
+     to `5–7 marches` ("five-march system") from the nearest river/depot!
+
+2. PEACETIME CANTON & TRAINED RESERVE MOBILIZATION (`Tech Level 26+` -> `37+`):
+   - *Regimental Canton System (`Level 26–36`, Prussian Canton model):* Assigns
+     each regiment a home district of registered peasant/townsman youths who drill
+     2–3 months a year and farm the rest—allowing a medium-population state to
+     punch far above its weight in wartime without starving peacetime agriculture!
+   - *Universal Short-Service Conscription & Trained Reserve Classes (`Level 37+`,
+     Krümper / Moltke Reserve Corps model):* Citizens serve 2–3 years active duty,
+     then enter organized **Reserve Divisions** for 10–15 years—multiplying fully
+     trained wartime army size `3x–5x` within weeks of railway mobilization!

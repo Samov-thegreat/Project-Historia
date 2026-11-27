@@ -1,0 +1,80 @@
+================================================================================
+DLC MODULE: 02_western_european_military/03_regiments_guards_and_orders.txt
+DLC: Arms of the West (DLC_00_ARMS_OF_THE_WEST)
+HOOK: [DLC_HOOK: REGIONAL_LAND_MILITARY_SYSTEMS]
+================================================================================
+
+[1] PERSISTENT LIVING MILITARY INSTITUTIONS
+--------------------------------------------------------------------------------
+Western European armies are never faceless numbers. *Arms of the West* tracks
+three persistent named military institutions inside `[Military]` and `[ENGINE_TRUTH]`:
+1. **Sovereign / Royal Household Guards**
+2. **Persistent Home-Linked Named Line Regiments & Corps**
+3. **Chivalric & Crusading Military Orders**
+
+[2] SOVEREIGN HOUSEHOLD GUARDS (ELITE SHIELD OR KINGMAKER)
+--------------------------------------------------------------------------------
+Rulers may establish and expand elite **Household / Palace Guard Regiments**
+(whether native noble bodyguards, veteran grenadiers/cuirassiers, or contracted
+foreign guards like Scots Guards, Swiss Guards, or Walloon Guards):
+- *Battlefield Role:* Reserve shock/morale anchor (`+15–25%` discipline & morale;
+  committing the Guard in person turns wavering battles—while watching the Guard
+  shatter breaks the entire army, as at Waterloo!).
+- *Domestic Coup Shield vs. Praetorian Threat:*
+  * Foreign-recruited Household Guards (e.g., Swiss/Scots Guards) have **zero
+    ties to domestic noble or urban factions**, making them extraordinarily
+    reliable during domestic riots or Frondes—PROVIDED their silver wages are
+    paid on time!
+  * Native aristocratic or politicized Guards stationed permanently in the
+    capital can become **kingmakers** (like Streltsy or politicized Guards
+    regiments) if unpaid, slighted, or courted by a rival heir!
+
+[3] NAMED LINE REGIMENTS & CORPS (VETERANCY, HONORS & HOME PROVINCE TIES)
+--------------------------------------------------------------------------------
+From `Tech Level 17+` (*Ordonnance / Tercios*) onward, core standing armies are
+organized into **Persistent Named Regiments** (and **Numbered/Named Corps** at
+`Tech Level 32+`). Players can personally found, name, inspect, reward, merge,
+or disband notable regiments:
+
+1. *Home-Province Recruitment Link (Canton / County / Regional Tie):*
+   - Each native regiment draws recruits from a specific home region/social class
+     (e.g., *1st Picardie Infantry*, *Tercio Viejo de Nápoles*, *42nd Highland
+     Foot*, *3rd Brandenburg Grenadiers*).
+   - **Demographic & Emotional Consequence:** If a named regiment is annihilated
+     in a botched siege or winter retreat, **its specific home province suffers
+     concentrated working-age male loss, war grief, and sharp local unrest!**
+   - Conversely, deploying a regiment to shoot down bread rioters *in its own
+     home province* carries **double mutiny/fraternization risk** compared to
+     bringing in regiments from another province!
+
+2. *Veterancy Tiers & Battle Honors:*
+   - Track veterancy: *Raw Levy / Green Recruits -> Seasoned Line -> Blooded
+     Veterans -> Old Guard / Immortal Elite*.
+   - Victorious campaigns engrave **Battle Honors** onto the regiment's colors/
+     standards—granting permanent esprit de corps (`Morale` & `Shock/Fire
+     Cohesion`), while flooding a battered veteran regiment with 70% raw conscripts
+     dilutes its veterancy until re-drilled!
+
+3. *Regimental Corporate Pride & Disbandment Danger:*
+   - Attempting to strip an ancient regiment's colors, slash its pay, merge it
+     into a rival unit, or demobilize unpaid veterans without land/severance
+     triggers **regimental mutinies**!
+
+[4] CHIVALRIC & CRUSADING MILITARY ORDERS (`Tech Level 11–28`, Ceremonial `29+`)
+--------------------------------------------------------------------------------
+Model both **Autonomous Religious-Military Orders** and **Monarchical Chivalric
+Orders**:
+1. *Religious-Military Orders* (Templar, Hospitaller, Teutonic, Santiago,
+   Calatrava, Alcántara, Avis, Christ, Lazarus):
+   - Hold real **M&T castles, rural commanderies, tax-exempt estates, and armed
+     brother-knights**!
+   - Powerful frontier bulwarks in holy/reconquest wars—BUT an order that grows
+     immensely rich and creditor to the Crown becomes a state-within-a-state,
+     tempting cash-starved monarchs to either **absorb the Grand Mastership into
+     the Crown** (like Ferdinand & Isabel taking the Spanish Orders!) or launch a
+     ruthless suppression/seizure (like Philip IV crushing the Templars in 1307!).
+2. *Sovereign Secular Chivalric Orders* (Garter, Golden Fleece, Saint-Esprit,
+   Black Eagle, Bath, Legion of Honour in modernizing eras):
+   - Scarce, high-prestige collars/medals the ruler awards personally to bind
+     fractious dukes, coalition allies, or victorious generals to the throne
+     without handing away royal land!

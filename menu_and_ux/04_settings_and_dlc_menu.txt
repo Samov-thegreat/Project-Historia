@@ -40,8 +40,13 @@ clean Markdown table showing current values and available options:
      leads in person; theater directives & delayed dispatches from the capital)
    - `CLOSER_OPERATIONAL_CONTROL` (closer operational prompts on distant battles)
 
-5. **Installed Expansions / Additional Content (`ACTIVE_DLCS`):**
+5. **Ironman `/console` Lock (`ironman_console_lock` — via *Arms of the West*):**
+   - `OFF` **[DEFAULT]** (`/console` cheat suite enabled at `0 days elapsed`)
+   - `ON` *(One-way lock for pure un-cheatable Ironman campaigns)*
+
+6. **Installed Expansions / Additional Content (`ACTIVE_DLCS`):**
    - Scan `./dlcs/` and `./engine/12_expansions_and_dlc_hooks/`:
      * Base Sovereign Engine v1.1: **ACTIVE**
+     * `DLC_00: Arms of the West` *(Free Pre-Installed DLC — `/console` Suite + Western European Land Military & European Inheritance)*: **INSTALLED & ACTIVE BY DEFAULT** *(Toggleable ON/OFF)*
      * `DLC_01: Sub-National & Vassal Rulers`: Display **INSTALLED (Toggleable)**
        if present in `./dlcs/`, or **RESERVED / NOT INSTALLED** by default.
