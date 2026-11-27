@@ -1,0 +1,42 @@
+================================================================================
+BOOKMARK 04 :: CROWNS AND CRUSADES (CK3 ICONIC ERA)
+EXACT START DATE: 15 September 1066 CE (Autumn — Eve of Stamford Bridge & Hastings)
+ERA TECH BASELINE: Unified Tech Level 13 – 14 (High Medieval & Song Commercial Surge)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+A three-way struggle for the English crown explodes as Harald Hardrada's Norwegian
+longships descend on Yorkshire while Duke William's invasion fleet awaits a south
+wind across the Channel. In the Near East, Sultan Alp Arslan's Seljuk horse-archers
+push onto the Armenian borderlands of a fiscally hollowed-out Byzantium (five years
+before Manzikert!). Meanwhile in Kaifeng, Northern Song China leads the planet in
+iron blast-furnace tonnage, woodblock print, and paper credit—yet groans under a
+bloated military payroll facing Khitan Liao and Tangut Western Xia.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1066 CE)
+--------------------------------------------------------------------------------
+1. **King Harold II Godwinson** (*Kingdom of England*, Age ~44 · Seat: Westminster, London)
+   - *Tech Level:* 13 · *Regime:* Anglo-Saxon Monarchy (*Witan* & Earldoms)
+   - *Situation:* Southern *fyrd* peasant levies have just dispersed for the
+     September harvest; Norwegian sails are off the Humber while Norman transports
+     mass at Saint-Valery!
+2. **King Harald III Sigurdsson ("Hardrada")** (*Kingdom of Norway*, Age ~51 · Seat: Fleet off Yorkshire)
+   - *Tech Level:* 13 · *Regime:* Norse Maritime Kingship (Leading Army in Person!)
+   - *Situation:* Physically commanding his invasion host alongside Harold's exiled
+     brother Tostig—mortal battlefield risk and immense glory hang on the next 10 days.
+3. **Sultan Alp Arslan** (*Great Seljuk Empire*, Age 37 · Seat: Rayy / Isfahan)
+   - *Tech Level:* 13 · *Regime:* Turko-Persian Iqta Sultanate
+   - *Situation:* Guided by brilliant Persian vizier Nizam al-Mulk; must channel
+     restless Turkmen nomadic ghazis outward toward Fatimid Syria or Byzantine
+     Anatolia lest they plunder Persian tax-paying peasantry.
+4. **Basileus Constantine X Doukas** (*Byzantine Empire*, Age 60 · Seat: Constantinople)
+   - *Tech Level:* 13 · *Regime:* Bureaucratic-Aristocratic Empire
+   - *Situation:* Ailing health; civil court bureaucrats in Constantinople clash
+     bitterly with Anatolian military magnate families while Norman adventurers
+     besiege Bari, the last Byzantine stronghold in Italy.
+5. **Emperor Yingzong / Dawn of Shenzong (Zhao Xu)** (*Northern Song Dynasty* · Seat: Bianjing / Kaifeng)
+   - *Tech Level:* 14 · *Regime:* Meritocratic Examination Empire
+   - *Situation:* Towering urban/commercial prosperity (`Tech Level 14`), yet 80%
+     of central revenue vanishes into massive standing infantry armies—setting up
+     Wang Anshi's explosive New Policies reform struggle!

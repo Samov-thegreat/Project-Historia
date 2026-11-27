@@ -1,0 +1,10 @@
+# OS & Editor artifacts only (Note: saves/*.txt ARE intentionally tracked in Git!)
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.scratch/
+temp/

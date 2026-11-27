@@ -1,0 +1,44 @@
+================================================================================
+BOOKMARK 07 :: SILVER, FAITH AND GUNPOWDER
+EXACT START DATE: 16 January 1556 CE (Winter — Abdication of Charles V to Philip II)
+ERA TECH BASELINE: Unified Tech Level 21 (Pike-and-Shot, Bullion & Confessional Wars)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Weary Emperor Charles V abdicates his Spanish, Netherlandish, Italian, and New
+World crowns to his twenty-eight-year-old son **Philip II** (splitting the Austrian
+Habsburg lands and Imperial title to brother Ferdinand). Potosí's mountain of
+silver is beginning to flood global markets—yet Spain's treasury teeters one year
+from the sovereign bankruptcy of 1557! One week later in China (`23 Jan 1556`),
+the catastrophic Shaanxi earthquake strikes; in February in northern India,
+thirteen-year-old **Akbar** inherits a precarious Mughal foothold under regent
+Bairam Khan; and **Suleiman the Magnificent** presides over the Ottoman Empire's
+zenith amid tragic palace succession intrigue.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1556 CE)
+--------------------------------------------------------------------------------
+1. **King Philip II** (*Hispanic Monarchy — Castile, Aragon, Low Countries, Naples, New Spain & Peru*, Age 28 · Seat: Brussels -> Valladolid)
+   - *Tech Level:* 21 · *Regime:* **Embodied Composite Monarchy / Multiple Personal Unions!**
+   - *Situation:* Rule an empire across three continents with multi-month courier
+     lag, crushed by inherited Fugger/Genoese war debt, fighting Valois France,
+     and facing rising Calvinist unrest in the rich Low Countries!
+2. **Padshah Akbar (under Regent Bairam Khan)** (*Mughal Empire*, Age 13 · Seat: Kalanaur / Delhi Campaign)
+   - *Tech Level:* 20 · *Regime:* Turko-Mongol Gunpowder Monarchy in **Regency!**
+   - *Situation:* Father Humayun dies tumbling down his library stairs days from
+     now; Hindu general Hemu marches on Delhi with war elephants, testing young
+     Akbar before the Second Battle of Panipat!
+3. **Sultan Suleiman I ("the Magnificent / Lawgiver")** (*Ottoman Empire*, Age 61 · Seat: Topkapı Palace, Constantinople)
+   - *Tech Level:* 21 · *Regime:* Imperial Sultanate at Territorial Peak
+   - *Situation:* Commanding from Budapest to Basra and Algiers, yet Hürrem Sultan
+     and surviving sons Selim and Bayezid circle toward bitter fraternal succession war.
+4. **Queen Mary I (with Heir Presumptive Princess Elizabeth at Hatfield)** (*Kingdom of England & Ireland*, Age 39 · Seat: Whitehall, London)
+   - *Tech Level:* 21 · *Regime:* Parliamentary Tudor Monarchy (Personal Union Marriage to Philip II!)
+   - *Situation:* Restoring Catholicism under intense Protestant friction, childless,
+     and pressured by husband Philip II to enter war against France (risking the
+     loss of Calais!).
+5. **Tsar Ivan IV ("the Terrible")** (*Tsardom of Russia*, Age 25 · Seat: Moscow Kremlin)
+   - *Tech Level:* 19 · *Regime:* Autocratic Boyar-Tsardom
+   - *Situation:* Freshly conquered Kazan and marching down the Volga on Astrakhan,
+     balancing Chosen Council reformers against entrenched boyar clans and Crimean
+     Tatar slave raids.

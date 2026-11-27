@@ -1,0 +1,47 @@
+================================================================================
+PROJECT HISTORIA :: menu_and_ux/04_settings_and_dlc_menu.txt
+ROLE: Interactive Engine Settings, Sliders & Expansion (DLC) Status Screen
+CROSS-REFERENCES: ./engine/03_settings_and_configuration/01_narrative_mechanical_slider.txt,
+                  ./engine/03_settings_and_configuration/02_autosave_and_thinking_settings.txt,
+                  ./engine/12_expansions_and_dlc_hooks/00_dlc_hook_specification.txt
+================================================================================
+
+[1] RENDERING THE SETTINGS & EXPANSIONS SCREEN (ZERO CALENDAR TIME)
+--------------------------------------------------------------------------------
+When opened from the Main Menu OR mid-campaign (`"Open Settings"`), render a
+clean Markdown table showing current values and available options:
+
+1. **Narrative <-> Mechanical Balance (`narrative_mechanical_slider`):**
+   - `NARRATIVE_FIRST_HYBRID (30)` **[DEFAULT]** — Rich, lengthy historical prose
+     foregrounded, backed by clean top status bar, Outliner & key chancery pulse.
+   - `TRUE_HYBRID (50)` — 50/50 rich narrative + structured M&T/EU4 tables & deltas
+     every turn.
+   - `MECHANICAL_HEAVY (75)` — Comprehensive class, sector, fiscal, military &
+     Disaster `%` tables every turn alongside grounded scene narrative.
+   - *Custom Slider (`0`–`100`):* Any exact integer from `0` (Chronicle Extreme)
+     to `100` (Grand Analyst Extreme).
+   *(Note: Underlying M&T/CK3/EU4 simulation always runs at 100% depth regardless
+   of display slider, and Epistemic Fog of War + Hidden Tech Tree concealment
+   always remain active!)*
+
+2. **Autosave Trigger (`autosave_policy`):**
+   *(Overwrites `./saves/historia_save.txt` in place — zero save slots)*
+   - `EVERY_TURN` **[DEFAULT]**
+   - `EVERY_N_TURNS:<N>` (e.g., every 3 or 5 turns)
+   - `CALENDAR_INTERVAL:<MONTHLY | QUARTERLY | SEASONAL | YEARLY>`
+   - `MAJOR_EVENTS_ONLY` (wars, peace treaties, successions, reforms, Disasters)
+   - `MANUAL_ONLY`
+
+3. **AI Pre-Output Thinking Depth (`ai_thinking_length`):**
+   - `CONCISE` | `STANDARD` **[DEFAULT]** | `DEEP` (`EXHAUSTIVE`)
+
+4. **Distant Battle Command (`distant_battle_control`):**
+   - `EMBODIED_STRICT` **[DEFAULT]** (live tactical battle choices only when ruler
+     leads in person; theater directives & delayed dispatches from the capital)
+   - `CLOSER_OPERATIONAL_CONTROL` (closer operational prompts on distant battles)
+
+5. **Installed Expansions / Additional Content (`ACTIVE_DLCS`):**
+   - Scan `./dlcs/` and `./engine/12_expansions_and_dlc_hooks/`:
+     * Base Sovereign Engine v1.1: **ACTIVE**
+     * `DLC_01: Sub-National & Vassal Rulers`: Display **INSTALLED (Toggleable)**
+       if present in `./dlcs/`, or **RESERVED / NOT INSTALLED** by default.

@@ -1,0 +1,58 @@
+================================================================================
+PROJECT HISTORIA :: menu_and_ux/02_new_campaign_flow.txt
+ROLE: Featured Historical Bookmarks Browser & Campaign Bootstrapping UX
+CROSS-REFERENCES: ./bookmarks/*.txt,
+                  ./engine/11_setup_saves_and_continuity/01_campaign_setup_and_custom_ruler.txt,
+                  ./engine/11_setup_saves_and_continuity/03_single_save_file_schema.txt
+================================================================================
+
+[1] RENDERING THE FEATURED HISTORICAL BOOKMARKS SCREEN
+--------------------------------------------------------------------------------
+When the player chooses **2. Featured Historical Bookmarks**, render a clean
+pure-Markdown table presenting all 11 curated start dates in `./bookmarks/`:
+
+1. `1279 BCE (Summer)` — **Chariots of Bronze** (`01_1279_bce_chariots_of_bronze.txt`)
+   *New Kingdom Egypt (Ramesses II), Hittite Empire, Middle Assyria, Shang China*
+2. `218 BCE (Spring)` — **Iron and Empires** (`02_0218_bce_iron_and_empires.txt`)
+   *Roman Republic vs. Carthage (Hannibal), Qin Empire (Qin Shi Huang), Seleucids, Maurya*
+3. `768 CE (9 Oct)` — **Swords of Faith and Silk** (`03_0768_ce_swords_of_faith_and_silk.txt`)
+   *Frankish Kingdom (Charlemagne), Abbasid Caliphate, Tang Dynasty, Byzantium*
+4. `1066 CE (15 Sep)` — **Crowns and Crusades** (`04_1066_ce_crowns_and_crusades.txt`)
+   *Anglo-Saxon England, Seljuk Empire, Northern Song China, Holy Roman Empire, Byzantium*
+5. `1356 CE (25 Dec)` — **Golden Bull and Red Turbans** (`05_1356_ce_golden_bull_and_red_turbans.txt`)
+   *MEIOU & Taxes Iconic Start: HRE (Charles IV), France/England, Yuan/Ming Rise, Ottomans, Vijayanagara*
+6. `1444 CE (11 Nov)` — **Rise of Empires** (`06_1444_ce_rise_of_empires.txt`)
+   *EU4 Iconic Start: Post-Varna Ottomans, Byzantium, Portugal, Castile, Ming China, Tenochtitlan/Cusco*
+7. `1556 CE (16 Jan)` — **Silver, Faith and Gunpowder** (`07_1556_ce_silver_faith_and_gunpowder.txt`)
+   *Habsburg Spain (Philip II), Mughal Empire (Akbar), Ottoman Peak (Suleiman), England, Sengoku Ashikaga/Oda*
+8. `1789 CE (5 May)` — **Age of Revolutions** (`08_1789_ce_age_of_revolutions.txt`)
+   *Bourbon France (Estates-General), United States (Washington), Great Britain, Russia (Catherine II), Qing (Qianlong)*
+9. `1871 CE (18 Jan)` — **Coal, Steel and Empires** (`09_1871_ce_coal_steel_and_empires.txt`)
+   *German Empire Proclamation, Meiji Japan, Victorian Britain, Third Republic France, Late Qing*
+10. `1936 CE (1 Jan)` — **The Gathering Storm** (`10_1936_ce_gathering_storm.txt`)
+    *Interwar Great Powers, Nationalist China, Spanish Second Republic, Industrial Mobilization*
+11. `1962 CE (16 Oct)` — **Twilight and Decolonization** (`11_1962_ce_twilight_and_decolonization.txt`)
+    *Cuban Missile Crisis Dawn: USA (Kennedy), USSR (Khrushchev), France (De Gaulle), India (Nehru), Newly Independent States*
+
+Plus Always Available:
+- **Any Other Sovereign on That Date:** The spotlighted rulers in each bookmark
+  are recommendations only—the player may select *any* independent sovereign
+  polity existing anywhere in the world on that bookmark's date!
+- **Custom Date (`00_any_date_in_history.txt`):** Pick any other day/year in
+  human history.
+
+[2] PRE-LAUNCH CONFIRMATION & EXISTING-SAVE GUARDRAIL
+--------------------------------------------------------------------------------
+1. Confirm:
+   - Chosen **Date** & **Sovereign Polity**
+   - **Historical Sovereign** vs. **Custom Ruler Designer** (`03_custom_ruler_designer_ux.txt`)
+   - **Settings** (accept defaults immediately unless player asks to tweak them).
+2. **Overwrite Check:** If `./saves/historia_save.txt` already contains an older
+   campaign, briefly ask confirmation before overwriting it with the new campaign!
+3. Once confirmed:
+   - Construct the complete historical `t=0` world & realm state using
+     `./engine/13_reference_data_and_tables/*`.
+   - Write `./saves/historia_save.txt` (`[SECTION A: RULER_VIEW]` + `[SECTION B:
+     ENGINE_TRUTH]`).
+   - Render **Turn 1** in full pure-Markdown UI with a **long, richly detailed,
+     multi-paragraph opening court/cabinet/camp scene**!

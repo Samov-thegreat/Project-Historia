@@ -1,0 +1,41 @@
+================================================================================
+BOOKMARK 03 :: SWORDS OF FAITH AND SILK
+EXACT START DATE: 9 October 768 CE (Autumn — Coronation of Charles & Carloman)
+ERA TECH BASELINE: Unified Tech Level 11 – 12 (Early Medieval & Abbasid Golden Dawn)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Pepin the Short has died, dividing the Frankish realm between twenty-year-old
+Charles (Charlemagne) and his resentful younger brother Carloman. In Mesopotamia,
+Caliph al-Mansur is raising the round marble-and-brick metropolis of Baghdad at
+the crossroads of global trade and scholarship. Byzantium braces under the
+iconoclast soldier-emperor Constantine V, while Tang China—scarred by the
+catastrophic An Lushan Rebellion—struggles to rein in autonomous *jiedushi*
+military governors.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 768 CE)
+--------------------------------------------------------------------------------
+1. **King Charles (Charlemagne)** (*Kingdom of the Franks*, Age 20 · Seat: Noyon / Aachen)
+   - *Tech Level:* 11 · *Regime:* Frankish Patrimonial Monarchy (Divided Realm)
+   - *Situation:* Co-king alongside hostile brother Carloman; Aquitaine is in
+     revolt, Lombard Italy threatens the Papacy, and pagan Saxon tribes raid the
+     northeastern forest marches.
+2. **Caliph Abu Ja'far al-Mansur** (*Abbasid Caliphate*, Age 54 · Seat: Madinat al-Salam / Baghdad)
+   - *Tech Level:* 12 · *Regime:* Caliphal Bureaucratic Empire
+   - *Situation:* Consolidating the newly built capital of Baghdad, fostering the
+     translation movement (`Knowledge` boom!), watching Alid rebellions and an
+     escaped Umayyad prince (Abd al-Rahman I) carving out an emirate in Córdoba.
+3. **Emperor Daizong (Li Yu)** (*Tang Dynasty*, Age 41 · Seat: Chang'an)
+   - *Tech Level:* 12 · *Regime:* Imperial Exam/Aristocratic Monarchy (Post-Rebellion)
+   - *Situation:* Tibetan Empire armies recently sacked Chang'an itself; northern
+     Hebei *jiedushi* warlords hoard taxes and troops (`Provincial Autonomy > 75%`),
+     forcing reliance on Jiangnan canal salt-monopoly revenues!
+4. **Basileus Constantine V Kopronymos** (*Eastern Roman / Byzantine Empire*, Age 50 · Seat: Constantinople)
+   - *Tech Level:* 12 · *Regime:* Thematic Imperial Autocracy
+   - *Situation:* Victorious soldier-emperor waging fierce campaigns against the
+     Bulgars while enforcing Iconoclasm against defiant monastic estates.
+5. **Emir Abd al-Rahman I ("the Falcon of Quraysh")** (*Emirate of Córdoba*, Age 37 · Seat: Córdoba)
+   - *Tech Level:* 12 · *Regime:* Refugee Umayyad Emirate
+   - *Situation:* Surviving Abbasid assassination plots, Arab tribal feuds, Berber
+     garrisons, and Christian Asturian raids in the northern mountains.

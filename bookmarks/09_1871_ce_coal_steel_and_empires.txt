@@ -1,0 +1,43 @@
+================================================================================
+BOOKMARK 09 :: COAL, STEEL AND EMPIRES
+EXACT START DATE: 18 January 1871 CE (Winter — Proclamation of the German Empire)
+ERA TECH BASELINE: Unified Tech Level 37 – 38 (Bessemer Steel, Rail, Telegraph & Germ Theory)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Inside the Hall of Mirrors at besieged Versailles, Prussian King Wilhelm I and
+Chancellor Otto von Bismarck proclaim the **German Empire**, overturning the
+European balance of power for a century while starving Paris teeters on the brink
+of the **Paris Commune**. Across the globe, the Suez Canal has just opened (1869),
+submarine telegraph cables link continents in hours, Meiji Japan abolishes feudal
+*han* domains at breakneck speed (`hanseki hōkan` -> `haihan chiken`), and post-
+Civil War America lays transcontinental steel rails across the Great Plains.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1871 CE)
+--------------------------------------------------------------------------------
+1. **Kaiser Wilhelm I & Chancellor Otto von Bismarck** (*German Empire* · Camp at Versailles -> Berlin)
+   - *Tech Level:* 38 · *Regime:* Federal Constitutional-Monarchical Empire (Reichstag + Bundesrat)
+   - *Situation:* Conclude the Treaty of Frankfurt (how harsh on Alsace-Lorraine
+     and the 5-billion-franc indemnity?), manage *Kulturkampf* & rising SPD labor
+     unions, and keep Russia and Austria-Hungary out of a French revanchist trap!
+2. **Emperor Meiji (Mutsuhito, with Oligarch Council: Ōkubo, Kido, Saigō, Iwakura)** (*Empire of Japan*, Age 18 · Seat: Tokyo Imperial Palace)
+   - *Tech Level:* 34 (Rapid Catch-Up Diffusion!) · *Regime:* Restored Oligarchic Imperial State
+   - *Situation:* Abolishing samurai domains & stipends to build railways, modern
+     conscript divisions, and shipyards—risking a massive traditionalist samurai
+     civil war (Satsuma Rebellion!) if pushed recklessly.
+3. **Prime Minister William Ewart Gladstone (under Queen Victoria)** (*United Kingdom of Great Britain & Ireland* · Seat: 10 Downing Street, London)
+   - *Tech Level:* 38 · *Regime:* Parliamentary Constitutional Monarchy (Global Hegemon)
+   - *Situation:* Workshop and banker of the world, commanding the Royal Navy and
+     British Raj—watching unified Germany and industrializing America erode
+     effortless supremacy while Irish Home Rule & reform debates intensify.
+4. **Chief of the Executive Power Adolphe Thiers / Government of National Defense** (*French Third Republic* · Bordeaux / Besieged Paris)
+   - *Tech Level:* 37 · *Regime:* Nascent Emergency Republic
+   - *Situation:* Paris is starving under Prussian guns, radical National Guardsmen
+     refuse to surrender their cannons (Paris Commune imminent!), and monarchist
+     deputies plot a Bourbon/Orléanist restoration against republicans!
+5. **Tongzhi Emperor (under Co-Regents Empress Dowagers Ci'an & Cixi + Prince Gong)** (*Qing Dynasty* · Seat: Beijing)
+   - *Tech Level:* 32 · *Regime:* Imperial Regency & Provincial *Zongli Yamen* Self-Strengthening
+   - *Situation:* Recovering from the Taiping catastrophe; powerful regional Han
+     viceroys (Zeng Guofan, Li Hongzhang, Zuo Zongtang) build modern arsenals while
+     court conservatives fight railways and telegraphs tooth and nail!

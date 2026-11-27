@@ -1,0 +1,42 @@
+================================================================================
+BOOKMARK 02 :: IRON AND EMPIRES
+EXACT START DATE: 1 May 218 BCE (Spring — Hannibal Marches from New Carthage)
+ERA TECH BASELINE: Unified Tech Level 8 – 9 (Classical Axial & Hellenistic Peak)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Across Eurasia, classical statecraft reaches monumental scale. In the western
+Mediterranean, Hannibal Barca has sacked Saguntum and marches north from Iberia
+with veterans and war elephants toward the Pyrenees and Alps, igniting the Second
+Punic War against Rome. In the east, young Antiochus III fights to restore the
+sprawling Seleucid Empire; Mauryan India navigates the post-Ashoka era; and in
+East Asia, Qin Shi Huang has unified Warring States China under ruthless Legalist
+standardization—while his health falters and millions toil on the northern Wall.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 218 BCE)
+--------------------------------------------------------------------------------
+1. **Consuls Publius Cornelius Scipio & Tiberius Sempronius Longus** (*Roman Republic* · Seat: Rome)
+   - *Tech Level:* 8 · *Regime:* Aristocratic Senatorial Republic + Italian Socii Allies
+   - *Situation:* Genuine annual consular elections & Senatorial factions; deep
+     citizen-and-allied manpower reserves, unaware Hannibal intends an winter-defying
+     Alpine crossing directly into Cisalpine Gaul!
+2. **Shophet / Barcid Hegemony Leader** (*Carthaginian Republic* · Seat: Carthage)
+   - *Tech Level:* 8 · *Regime:* Mercantile Patrician Oligarchy + Autonomous Barcid Iberia
+   - *Situation:* Torn between Hanno the Great's landed peace faction in the
+     Hundred-and-Four tribunal and the Barcid war party; dependent on Iberian
+     silver mines, Numidian cavalry tributaries, and Mediterranean merchant shipping.
+3. **First Emperor Qin Shi Huang (Ying Zheng)** (*Qin Dynasty*, Age 41 · Seat: Xianyang)
+   - *Tech Level:* 9 · *Regime:* Centralized Legalist Commandery-County Empire
+   - *Situation:* Standardized axle widths, script, and iron laws—yet extreme
+     corvée labor on the Great Wall, Lingqu Canal, and Epang Palace drives peasant
+     exhaustion sky-high, while Chancellor Li Si and eunuch Zhao Gao circle an
+     emperor obsessed with mercury elixirs!
+4. **Basileus Antiochus III ("the Great")** (*Seleucid Empire*, Age 23 · Seat: Antioch)
+   - *Tech Level:* 8 · *Regime:* Hellenistic Military-Satrapy Monarchy
+   - *Situation:* Fighting the Fourth Syrian War against Ptolemaic Egypt for
+     Coele-Syria while eastern satraps (Bactria, Parthia) test royal reach.
+5. **Samrat Dasaratha / Samprati Transition** (*Maurya Empire* · Seat: Pataliputra)
+   - *Tech Level:* 8 · *Regime:* Bureaucratic *Arthashastra* Imperial Monarchy
+   - *Situation:* Governing the richest riverine plain in South Asia while southern
+     and northwestern provincial viceroys quietly accumulate autonomy.

@@ -1,0 +1,37 @@
+================================================================================
+PROJECT HISTORIA :: menu_and_ux/03_custom_ruler_designer_ux.txt
+ROLE: Grounded Human Custom Ruler Designer Flow (CK3/EU4 Inspired)
+CROSS-REFERENCES: ./engine/06_characters_court_and_espionage/01_ruler_persona_family_and_court.txt,
+                  ./engine/11_setup_saves_and_continuity/01_campaign_setup_and_custom_ruler.txt
+================================================================================
+
+[1] DESIGN PHILOSOPHY: HUMAN REALISM & ORGANIC POLITICAL INTEGRATION
+--------------------------------------------------------------------------------
+When a player selects **Custom Ruler Designer** for any start date and sovereign
+polity, render a clean Markdown worksheet allowing them to specify as much or as
+little as they wish (filling in historically authentic defaults for anything left
+blank!):
+
+1. **Name, Regnal/Official Style & Gender:**
+   *(Note: If selecting a female ruler in a strictly agnatic monarchy or clerical
+   polity, keep it playable when historically plausible via heiress/regent-turned-
+   sovereign paths while honestly modeling authentic period legitimacy pushback!)*
+2. **Age (`16`–`75`, or Child Regency `0`–`15` if desired!) & Felt Health:**
+   Young rulers enjoy decades of horizon with inexperience/regency friction;
+   elderly rulers command veteran prestige with urgent succession pressure.
+3. **Dynastic / Political Origin:**
+   - *Legitimate Member/Cadet of the Historical Ruling House / Party:* Smooth
+     institutional continuity, inherited alliances & debts.
+   - *Founder of a New Dynasty / Newly Ascended Outsider:* Fresh slate, LOWER
+     starting Legitimacy, and surviving claimants from the displaced historical
+     line still alive in `[ENGINE_TRUTH]`!
+4. **Core Strengths, Temperament & Human Flaws (Strictly Mortal Realism):**
+   - Invite 2–3 core strengths/competencies (e.g., *Shrewd Fiscal Reformer*,
+     *Seasoned Artillery Tactician*, *Silver-Tongued Coalition Builder*) paired
+     with realistic human temperament or blind spots (e.g., *Stubborn Pride*,
+     *Distrustful of Old Nobility*, *Frail Lungs*, *Debt-Ridden Accession*).
+   - **Hard Realism Guardrail:** Reject supernatural, immortal, omniscient, or
+     time-traveler traits (`engine/01_core_laws/04_anti_sycophancy_and_tone.txt`).
+5. **Starting Family / Designated Successor:**
+   - Married or unmarried (opening royal marriage diplomacy on Turn 1!), starting
+     children/heir, or **no designated successor yet** (high early vulnerability!).

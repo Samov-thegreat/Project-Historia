@@ -1,0 +1,65 @@
+================================================================================
+PROJECT HISTORIA :: player_guide/SOVEREIGN_TIPS_AND_SURVIVAL.txt
+ROLE: Practical Historical Statecraft & Survival Notes for Embodied Sovereigns
+================================================================================
+
+[1] TEN LESSONS LEARNED THE HARD WAY BY REAL HISTORICAL RULERS
+--------------------------------------------------------------------------------
+1. RICH COUNTRY != SOLVENT CROWN:
+   If your nobles and church hold tax exemptions and your Provincial Autonomy is
+   70%, your merchants and magnates can swim in silver while your royal treasury
+   defaults! Build **State Reach**, audit tax farmers, and extend road/post
+   infrastructure (`CE`) before launching expensive wars.
+
+2. WATCH WHO RUNS YOUR INTELLIGENCE:
+   A brilliant, loyal Spymaster saves your life from midnight coups. A bribed or
+   ambitious Spymaster hides the plot they are co-leading! Never make your
+   intelligence chief the sole unmonitored gatekeeper of truth.
+
+3. HORSES AND ARMIES EAT MOUNTAINS OF FODDER:
+   Ten thousand cavalry horses eat roughly eight times the weight of ten thousand
+   infantrymen! Marching large armies across winter snows, spring mud
+   (*rasputitsa*), or scorched hills away from rivers or railways destroys more
+   regiments through typhus and starvation than pitched battle.
+
+4. PERSONAL COMMAND IS A DOUBLE-EDGED SWORD:
+   Taking the field personally gives you live tactical control and inspires your
+   vanguard—but a stray crossbow bolt or cavalry encirclement can kill or capture
+   you, and whoever you leave as Regent in the capital rules weeks behind your back.
+
+5. REFORMS WITHOUT LEVERAGE INVITE A FRONDE:
+   Revoking centuries-old noble or corporate privileges by decree alone when those
+   elites command 45% Leverage and half your officer corps triggers tax strikes,
+   parliamentary paralysis, or civil war. Divide rivals, build loyal salaried
+   administrators, or strike after victory when royal prestige peaks.
+
+6. GUARD YOUR SUCCESSION & PERSONAL UNIONS EARLY:
+   - In monarchies and autocracies: dying without a designated successor ends your
+     campaign in a succession crisis!
+   - In Personal Unions: check whether your crowns have conflicting succession
+     laws (e.g., Salic Law in one kingdom, female inheritance or noble election
+     in the other) before an untimely fever splits your empire.
+   - In genuine democracies: inflation, bread prices, and unpopular wars lose
+     elections—and failing to win election ends the run!
+
+7. PRIVATE INVESTMENT WORKS WHILE YOU SLEEP—IF PROPERTY IS SAFE:
+   In Historia-Engine's M&T v3 economy, prosperous burghers, guilds, nobles, and
+   capitalists autonomously build mills, ships, workshops, and factories using
+   their own surplus—UNLESS arbitrary confiscations, hyperinflation, or war
+   looting scare capital into hiding.
+
+8. KNOWLEDGE & LITERACY DRIVE YOUR UNIFIED TECH LEVEL:
+   You cannot magically decree future inventions centuries early. Patronize
+   universities, protect artisan/scholar migration, keep trade lanes open, and
+   build sanitation & printing/schooling infrastructure so `Knowledge` grows.
+
+9. DISTANT COLONIES & CHARTERED COMPANIES DEVELOP MINDS OF THEIR OWN:
+   When dispatches take five months each way across the ocean, viceroys and
+   Chartered Companies will skim customs, smuggle with rivals, and start frontier
+   wars for private gain—and heavy extraction without representation eventually
+   turns settlers into revolutionaries.
+
+10. OVERTHROW IS NOT NECESSARILY THE END:
+    If a coup or revolution drives you from the palace while you survive, you can
+    choose to keep playing from a loyalist rump province, island, or foreign
+    exile—plotting your return for as long as you draw breath!

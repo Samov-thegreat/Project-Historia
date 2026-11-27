@@ -1,0 +1,47 @@
+================================================================================
+BOOKMARK 08 :: AGE OF REVOLUTIONS
+EXACT START DATE: 5 May 1789 CE (Spring — Opening of the Estates-General at Versailles)
+ERA TECH BASELINE: Unified Tech Level 30 – 31 (Enlightenment Peak & Early Steam Dawn)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Five days after George Washington took the oath of office in New York as first
+President of the United States under its new Constitution, 1,200 deputies of the
+Clergy, Nobility, and Third Estate file into the Salle des Menus-Plaisirs at
+Versailles. France is fiscally bankrupt (`Debt Service > 55%` of revenue!), Paris
+bread prices are at generational highs after the 1788 hailstorm, and noble
+*parlements* refuse to surrender tax exemptions without summoning the Estates.
+Meanwhile, William Pitt the Younger's Britain harnesses Watt's rotary steam engines
+and public credit, while Catherine the Great wages war against both the Ottomans
+and Gustav III's Sweden.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1789 CE)
+--------------------------------------------------------------------------------
+1. **King Louis XVI** (*Kingdom of France*, Age 34 · Seat: Palace of Versailles)
+   - *Tech Level:* 30 · *Regime:* Absolute Monarchy Entering **Estates-General & Revolutionary Disaster!**
+   - *Situation:* Ultimate test of M&T fiscal & class politics: can you break the
+     noble/clerical tax veto, adopt vote-by-head or reform finance with Necker,
+     keep the Gardes Françaises paid and loyal, and import emergency Baltic grain—
+     or watch Versailles fall to the National Assembly and Bastille crowds?
+2. **President George Washington** (*United States of America*, Age 57 · Seat: Federal Hall, New York City)
+   - *Tech Level:* 30 · *Regime:* **Genuine Constitutional Federal Republic (Elected!)**
+   - *Situation:* Unpaid Revolutionary War debts, Hamilton vs. Jefferson cabinet
+     design, British forts refusing to vacate the Northwest, Spanish closure of
+     New Orleans, and zero standing navy.
+3. **Prime Minister William Pitt the Younger (under King George III)** (*Kingdom of Great Britain*, Age 29 · Seat: Westminster, London)
+   - *Tech Level:* 31 · *Regime:* Parliamentary Constitutional Monarchy
+   - *Situation:* Early steam industrialization (`Tech Level 31`), sinking-fund
+     debt recovery after losing the Thirteen Colonies, EIC expansion in India,
+     George III recovering from his recent Regency madness scare, and watching
+     Bourbon rival France implode across the Channel.
+4. **Empress Catherine II ("the Great")** (*Russian Empire*, Age 60 · Seat: Winter Palace, St. Petersburg)
+   - *Tech Level:* 29 · *Regime:* Serf-Noble Imperial Autocracy
+   - *Situation:* Fighting a two-front war against the Ottoman Empire (Potemkin/
+     Suvorov in the south) and Sweden right off the Baltic coast!
+5. **Qianlong Emperor (Hongli)** (*Qing Dynasty*, Age 77 · Seat: Forbidden City / Yuanmingyuan, Beijing)
+   - *Tech Level:* 28 · *Regime:* Manchu-Han Bureaucratic Empire
+   - *Situation:* Vast population boom (~300 million!) straining arable land
+     (`SFR` tightening in inland hills -> White Lotus uprising brewing), while
+     aging emperor's favorite **Heshen** runs the most staggering corruption
+     network in imperial history!

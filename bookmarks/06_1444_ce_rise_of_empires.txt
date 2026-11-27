@@ -1,0 +1,44 @@
+================================================================================
+BOOKMARK 06 :: RISE OF EMPIRES (EU4 ICONIC START)
+EXACT START DATE: 11 November 1444 CE (Autumn — Morning After the Battle of Varna)
+ERA TECH BASELINE: Unified Tech Level 17 – 18 (Renaissance, Print & Caravel Dawn)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+Yesterday outside Varna on the Black Sea coast, King Władysław III of Poland and
+Hungary charged headlong into the Janissary square and fell dead on the field—
+shattering the last great Christian crusade to save Constantinople and plunging
+Poland, Lithuania, Bohemia, and Hungary into interregnum turmoil. Portuguese
+caravels round Cape Verde along West Africa; Ming China under young Emperor
+Zhengtong marches blindly toward eunuch Wang Zhen's northern frontier obsession;
+and in the Americas, Moctezuma I's Triple Alliance and Pachacuti's Cusco expand
+vigorously with zero awareness of ships beyond the eastern horizon.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1444 CE)
+--------------------------------------------------------------------------------
+1. **Sultan Murad II / Young Mehmed II** (*Ottoman Empire* · Field of Varna / Edirne)
+   - *Tech Level:* 18 · *Regime:* Imperial Devshirme & Timar Sultanate
+   - *Situation:* Fresh off victory at Varna; Grand Vizier Çandarlı Halil Pasha
+     clashes with hawkish court tutors around ambitious twelve-year-old heir
+     Mehmed—nine years before the bronze bombards turn on Constantinople!
+2. **Basileus John VIII Palaiologos** (*Byzantine Empire*, Age 51 · Seat: Blachernae Palace, Constantinople)
+   - *Tech Level:* 17 · *Regime:* Rump Imperial City-State + Morea Despotate
+   - *Situation:* Extreme survival test: Varna has just failed, Constantinople's
+     population has shrunk inside vast Theodosian walls, Orthodox clergy riot
+     against the Union of Florence, and brother Constantine governs the Morea.
+3. **King Afonso V (under Regent Infante Pedro, Duke of Coimbra)** (*Kingdom of Portugal*, Age 12 · Seat: Lisbon)
+   - *Tech Level:* 18 · *Regime:* Royal Monarchy under **Regency!**
+   - *Situation:* Caravels sponsored by uncle Henrique (Henry the Navigator) probe
+     the Saharan/Senegal coast (`True Cartographic Fog of War`), while Duke of
+     Braganza intrigues against Regent Pedro at court!
+4. **Emperor Zhengtong (Zhu Qizhen)** (*Ming Dynasty*, Age 16 · Seat: Forbidden City, Beijing)
+   - *Tech Level:* 18 · *Regime:* Grand Secretariat & Eunuch Imperial Autocracy
+   - *Situation:* Powerful court eunuch Wang Zhen dominates palace paperwork while
+     Oirat Mongol strongman Esen Taishi unifies the northern steppe (five years
+     before the catastrophic Tumu Crisis where Zhengtong was historically captured!).
+5. **Huey Tlatoani Moctezuma Ilhuicamina (Moctezuma I)** (*Tenochtitlan / Aztec Triple Alliance*, Age ~46 · Seat: Tenochtitlan)
+   - *Tech Level:* 4 (Mesoamerican Hydraulic/Urban Outlier) · *Regime:* Hegemonic Tributary Triple Alliance
+   - *Situation:* Expanding tributary reach toward the Gulf Coast; severe 1450s
+     Valley of Mexico frosts/famine (*One Rabbit*) lie six years ahead unless
+     chinampa dikes and granaries are fortified!

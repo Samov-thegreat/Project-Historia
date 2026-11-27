@@ -1,0 +1,41 @@
+================================================================================
+BOOKMARK 01 :: CHARIOTS OF BRONZE
+EXACT START DATE: 1 June 1279 BCE (Early Summer — Accession of Ramesses II)
+ERA TECH BASELINE: Unified Tech Level 3 – 4 (Late Bronze Age Palace Economies)
+================================================================================
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0
+--------------------------------------------------------------------------------
+The Late Bronze Age "Club of Great Powers" stands at its glittering, fragile peak.
+Chariot aristocracies (*maryannu*), royal scribes writing in Akkadian cuneiform on
+clay tablets, and long-distance copper-and-tin maritime networks bind Egypt,
+Hatti, Babylonia, Assyria, and Mycenaean Greece into a single diplomatic web—while
+far to the east in the Yellow River valley, the Shang kings divine with oracle
+bones and field bronze-halberd armies.
+
+[2] SPOTLIGHTED SOVEREIGN RULERS (OR CHOOSE ANY SOVEREIGN IN 1279 BCE)
+--------------------------------------------------------------------------------
+1. **Pharaoh Ramesses II** (*New Kingdom Egypt*, Age 24 · Seat: Pi-Ramesses / Memphis)
+   - *Tech Level:* 4 · *Regime:* Sacred Palace Monarchy
+   - *Situation:* Newly crowned after Seti I's death. Amun's priesthood in Thebes
+     holds vast tax-exempt temple lands, Canaanite vassal princes waver in loyalty,
+     and war with the Hittite Empire over Kadesh looms in Syria.
+2. **Great King Muwatalli II** (*Hittite Empire / Hatti*, Age ~42 · Seat: Hattusa / Tarhuntassa)
+   - *Tech Level:* 4 · *Regime:* Composite Imperial Monarchy + Syro-Anatolian Vassals
+   - *Situation:* Northern Kaska highlanders raid near Hattusa even as Egyptian
+     armies prepare to march north into the Orontes valley; ambitious brother
+     Hattusili commands the northern frontier armies.
+3. **King Adad-nirari I** (*Middle Assyrian Kingdom*, Age ~35 · Seat: Assur)
+   - *Tech Level:* 4 · *Regime:* Militarized Ashur-Priesthood Kingship
+   - *Situation:* Expanding aggressively across Upper Mesopotamia against Mitanni
+     remnants, demanding recognition as a "Great King" and "Brother" from Hatti
+     and Karduniash (Babylon).
+4. **Wanax of Mycenae** (*Mycenaean Argolid*, Historical/Custom · Seat: Citadel of Mycenae)
+   - *Tech Level:* 4 · *Regime:* Linear-B Palace Citadel & Aegean Hegemony
+   - *Situation:* Dependent on fragile maritime copper/tin trade routes, palace
+     wool/oil redistribution, and restless Achaean vassal citadels looking toward
+     western Anatolian (*Wilusa*/Troy) raids.
+5. **King Wu Ding's Successors — King Zu Jia / Lin Xin Era** (*Shang Dynasty*, Seat: Yin / Anyang)
+   - *Tech Level:* 3 · *Regime:* Patrimonial Lineage & Oracle-Divination Kingship
+   - *Situation:* Vast bronze ritual foundries, tributary frontier *fang* states,
+     and restive Qiang pastoralists along the western Loess marches.

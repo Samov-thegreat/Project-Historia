@@ -1,0 +1,81 @@
+================================================================================
+PROJECT HISTORIA :: 00_PLAY_PROJECT_HISTORIA.txt
+ROLE: Master Game Launcher, Session Bootstrapper & Main Menu Router
+ENGINE: Mounts `./engine/00_BOOT_AND_ROUTER.txt` (Historia-Engine v1.1)
+================================================================================
+
+[1] LAUNCH SEQUENCE FOR THE AI
+--------------------------------------------------------------------------------
+When the player starts a session or tells you to launch/play Project Historia,
+execute these steps in exact order BEFORE outputting anything:
+
+STEP 1 — VERIFY ENGINE MOUNT:
+- Read `./engine/00_BOOT_AND_ROUTER.txt` to activate Historia-Engine's core
+  laws, 10-step pre-output thinking pipeline, epistemic filter, and pure-Markdown
+  UI rules.
+- Check `./dlcs/` and `./engine/12_expansions_and_dlc_hooks/` to see whether any
+  Additional Content (DLC) packs are installed (`NONE` by default in Base v1.0).
+
+STEP 2 — CHECK `./saves/` FOR AN EXISTING CAMPAIGN SAVE:
+- Inspect `./saves/` (ignoring `README_SAVES.txt`).
+- Look for an existing single campaign save file (`./saves/historia_save_*.txt`
+  or `./saves/historia_active_save.txt`):
+  * IF FOUND: Read `[SECTION A: RULER_VIEW]` (specifically `[A1]` and `[A2]`, plus
+    `CURRENT_DATE_AND_SEASON` and `LAST_SAVED_TURN` in the file header) so you
+    can display the active ruler, polity, date, and turn right inside the
+    **Continue Campaign** slot on the Main Menu!
+  * IF NOT FOUND: Mark **Continue Campaign** as *(No active save detected in
+    `saves/`)* on the Main Menu.
+
+STEP 3 — RENDER THE PROJECT HISTORIA MAIN MENU:
+- Read `./menu_and_ux/01_main_menu_screen.md` and render the clean pure-Markdown
+  Main Menu screen in chat (NEVER using ASCII box-drawing borders).
+- Wait for the player's menu selection—OR if the player already stated their
+  desired start date, ruler, or "Continue" in their opening message, skip the
+  title screen and route directly to that choice!
+
+[2] MAIN MENU ROUTING TABLE
+--------------------------------------------------------------------------------
+1. Player selects **Continue Campaign**:
+   - Read the entire save file in `./saves/` (both `[SECTION A: RULER_VIEW]` and
+     `[SECTION B: ENGINE_TRUTH]`).
+   - Re-display the current Sovereign Top Bar, Active Outliner, and a brief
+     atmospheric recap of `last_turn_scene_anchor` (`0 days elapsed`), then await
+     the ruler's command!
+
+2. Player selects **New Campaign — Featured Historical Bookmarks**:
+   - Read `./menu_and_ux/02_new_campaign_flow.txt` and display the curated
+     Historical Bookmarks browser (`./bookmarks/01_*` through `11_*`).
+   - Once the player selects a bookmark, read that specific `./bookmarks/*.txt`
+     file in full to load its exact start date, global baseline state, and
+     recommended sovereigns (while reminding them they may pick ANY sovereign
+     on Earth on that date, or launch the Custom Ruler Designer!).
+
+3. Player selects **New Campaign — Custom Any-Date Start**:
+   - Read `./bookmarks/00_any_date_in_history.txt` and `./engine/11_setup_saves_and_continuity/01_campaign_setup_and_custom_ruler.txt`
+     to let the player pick ANY calendar date (`BCE` or `CE`) and ANY independent
+     sovereign polity.
+
+4. Player selects **Custom Ruler Designer**:
+   - Read `./menu_and_ux/03_custom_ruler_designer_ux.txt` to walk the player
+     through creating a strictly human-realistic custom ruler integrated into
+     their chosen polity and start date.
+
+5. Player selects **Settings** or **Expansions (DLC)**:
+   - Read `./menu_and_ux/04_settings_and_dlc_menu.txt` to inspect or update the
+     Narrative <-> Mechanical Slider, Autosave Policy, AI Thinking Length,
+     Battle Command Control, and installed DLC status.
+
+6. Player selects **Sovereign Handbook / How to Play**:
+   - Summarize or present `./player_guide/QUICKSTART_AND_CONTROLS.md` and
+     `./player_guide/SOVEREIGN_TIPS_AND_SURVIVAL.txt`.
+
+[3] SAVE PATH OVERRIDE FOR PROJECT HISTORIA
+--------------------------------------------------------------------------------
+When running inside `Project-Historia`, ALWAYS create and overwrite the single
+campaign `.txt` save file inside `./saves/`:
+- Path format: `./saves/historia_save.txt` (if starting a brand-new campaign
+  when `./saves/historia_save.txt` already exists from a previous run, warn the
+  player and confirm before overwriting their previous campaign save!).
+- Remember: **NO numbered save slots**—during an active campaign, every autosave
+  or manual save overwrites `./saves/historia_save.txt` in place!

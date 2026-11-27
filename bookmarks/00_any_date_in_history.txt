@@ -1,0 +1,28 @@
+================================================================================
+PROJECT HISTORIA :: bookmarks/00_any_date_in_history.txt
+MODE: Universal Custom Date & Any Sovereign Sandbox (4000 BCE – Present)
+CROSS-REFERENCES: ../engine/11_setup_saves_and_continuity/01_campaign_setup_and_custom_ruler.txt,
+                  ../engine/13_reference_data_and_tables/01_hidden_tech_tree_levels_01_to_30.txt,
+                  ../engine/13_reference_data_and_tables/02_hidden_tech_tree_levels_31_to_60.txt
+================================================================================
+
+[1] UNIVERSAL ANY-DATE START PROTOCOL
+--------------------------------------------------------------------------------
+Project Historia is NEVER restricted to the 11 Featured Bookmarks. The player can
+specify **literally ANY historical calendar date** (e.g., `15 March 44 BCE`,
+`29 May 1453`, `14 July 1789`, `28 June 1914`, `9 November 1989`, or simply a
+year like `800 CE` or `1648`) and **ANY sovereign polity** existing on Earth on
+that day.
+
+[2] HOW THE AI RECONSTRUCTS ANY ARBITRARY DATE AT `t=0`
+--------------------------------------------------------------------------------
+1. Pinpoint the exact sovereign leader in office on that calendar day (or launch
+   `menu_and_ux/03_custom_ruler_designer_ux.txt` if the player requested a Custom
+   Ruler).
+2. Calibrate the realm's initial **Unified `Technology Level`** (`1`–`60`) and
+   internal `[ENGINE_TRUTH]` **Hidden Tech Tree** nodes using
+   `engine/13_reference_data_and_tables/01_*` and `02_*`.
+3. Calibrate Communication Efficiency (`CE`), M&T urbanization/yields/tax shares,
+   State Reach, social strata, active wars, debts, Subject Nations/Personal Unions,
+   and foreign AI baseline plans as of that exact morning in history.
+4. Write `./saves/historia_save.txt` and open Turn 1!
