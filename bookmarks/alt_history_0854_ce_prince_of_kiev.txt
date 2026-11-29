@@ -1,0 +1,505 @@
+================================================================================
+ALTERNATE-HISTORY BOOKMARK :: THE PRINCE OF KIEV
+FILE: bookmarks/alt_history_0854_ce_prince_of_kiev.txt
+MODE: Alternate-Timeline Custom Start (Pre-Confirmed Campaign Setup Packet)
+EXACT START DATE: 2 January 854 CE (Winter, Morning — Accession of Prince Alexis)
+ERA TECH BASELINE: Unified Tech Level 11 – 12 (Early Medieval & Abbasid Golden
+Dawn); per-realm values listed in [6]. Rus' frontier realm: Tech Level 10.
+CROSS-REFERENCES: ../engine/01_core_laws/02_historical_baseline_and_butterfly.txt,
+                  ../engine/11_setup_saves_and_continuity/01_campaign_setup_and_custom_ruler.txt,
+                  ../engine/11_setup_saves_and_continuity/03_single_save_file_schema.txt,
+                  ../menu_and_ux/02_new_campaign_flow.txt
+LOAD RULE: This file is a PRE-CONFIRMED Campaign Setup packet. All four setup
+parameters (date, polity, ruler, settings) are fixed in [3] and [8] — skip the
+interactive setup dialogue, write the single save file, and open Turn 1 directly.
+TIMELINE RULE: This is NOT real-world 854 CE. Reconstruct the full causal
+backstory from [0]–[2]; every polity starts on THIS timeline's history, with the
+divergence ledger in [2] seeded into [SECTION B: ENGINE_TRUTH ->
+world_simulation_and_butterfly_ledger].
+PLAYER LOAD PATH: Main Menu -> New Campaign -> Custom/Any-Date Start, referencing
+this file. (Not one of the 11 Featured Bookmarks; not listed in the bookmark table.)
+================================================================================
+
+[0] POINT OF DIVERGENCE (THE LONG DIVERGENCE)
+--------------------------------------------------------------------------------
+This timeline's first divergence predates living memory. It is a cascade, not a
+single day. Fixed divergence nodes, earliest first:
+
+D1 (6th century CE) — BYZANTINE ITALY & CRETE HOLD; VANDALS SURVIVE: Justinian's
+reconquest of the Italian peninsula consolidates and never fully unravels — the
+Lombards never take the whole peninsula, the Duchies of Naples and Sicily remain
+Byzantine client polities through the centuries, and imperial islands such as
+Crete remain under Constantinople's rule. In North Africa, the Vandal Kingdom
+survives the Justinianic invasion (534 CE) through diplomacy and steady payments,
+enduring as a Christian kingdom on tribute terms with the powers across the sea.
+
+D2 (7th century CE) — JERUSALEM HOLDS; ARIANISM DIES: The Arab expansion still
+conquers Iberia (as in real history), but the drive for Jerusalem FAILS — the
+Holy Land remains Byzantine, and a Christian Kingdom of Jerusalem (Judea) persists
+as a Byzantine vassal. Across Europe and North Africa, Arianism is extinguished
+through conversion waves; by 854 no Arian kingdom remains anywhere in Europe.
+
+D3 (late 8th–early 9th century) — THE STEPPE TURNS EARLIER: The Cuman-Kipchaks
+migrate onto the western steppe generations ahead of schedule. After two failed
+attempts to destroy the Khazar Khaganate, they shift from nomadism to
+semi-nomadism; a third war (~795–800 CE, engine-calibrated) ends with the Cuman
+forces destroying the Khazar Khaganate entirely even though their khan falls in
+the war. The Cuman-Kipchaks take control of the entire Pontic-Caspian Steppe.
+
+D4 (804 CE) — THE NORSE ARE EXPELLED; RUS' CHRISTIANIZED: The Eastern Slavic
+peoples, consolidating into 7 great tribes (Illmen, Krivichi, Dregovichi,
+Dulebes, Drevlians, Severians, and Vyatichi), seek a leader to expel the Norse
+from the Rus' land. They find Samovlad — shortened to "Samov". In 804 he drives
+the Norse out of the Rus' lands (no Rurikid dynasty ever rules here). Later that
+year, the 7 tribal leaders and Samov hold the Council of Kiev: all convert to
+Christianity via a Byzantine missionary; Samov is given the title Prince of Kiev
+with nominal authority over the Rus' realm, while actual power stays with the 7
+leaders; laws are grounded in Scripture and tax collection is modeled on
+Byzantine imperial practice.
+
+D5 — CAROLINGIAN UNITY PERSISTS: The Frankish empire never formally partitions.
+Through Samov's death in late 853, his court believed the Franks still lived
+under one king — and in January 854 that surface unity still stands.
+
+D6 (815–821 CE) — THE KHAN'S REACTION & THE CRIMEAN WAR: The newly elected Cuman
+Khan, seeking a hereditary monarchy, centralized rule, and the title of Great
+Khan, invades Rus' in 815 and has his entire army destroyed against Samov's
+wooden fortifications at the Battle of Kiev. He uses the disaster to impose
+central authority and a sedentary transition, settling the Cumans on the Pontic
+portion of the steppe (rather than the whole Pontic-Caspian). He then wages war
+against the Byzantines in Crimea (~817–821): even with limited Rus' support sent
+to aid Byzantium against their shared steppe enemy, the Khan seizes Crimea,
+reducing the Byzantines to coastal cities there and making Crimea his power base.
+He dies in 825; his son inherits, crushes clan rebellions, converts to Islam, and
+views the Rus' as deadly rivals.
+
+[1] WORLD HISTORICAL MOMENTUM AT t=0 (2 JANUARY 854 CE)
+--------------------------------------------------------------------------------
+In Italy, Constantinople's grip is stronger than it has been in three centuries.
+Generations of intermarriage between the Byzantine vassals — the Duchy of Naples
+and the Duchy of Sicily (with the Count of Malta as vassal to the Duke of
+Sicily) — ended with the Duke of Naples inheriting Sicily. Constantinople first
+welcomed the union. Then the merged duke, Sergius, proclaimed himself King
+Sergius I of Naples and Sicily, Overlord of Malta, and claimed a title asserting
+Roman legacy ("King of Rome"); his Latinization policies and Roman claim shattered
+relations with Byzantium and brought war. The new kingdom repeatedly repelled
+Byzantine assaults and even destroyed the entire Byzantine imperial fleet — until
+an imperial counterstrike struck straight at Naples itself. Under the settlement
+of 853, the County of Malta was fully annexed and integrated into the Byzantine
+Empire; King Sergius I was deposed and exiled to Crete under imperial custody;
+his brother Leo was placed on the throne of Naples and Sicily; and Latinization
+was reversed in favor of integration over autonomy. On the surface the kingdom
+is loyal again. Beneath the surface, King Leo I — crowned by Constantinople while
+his exiled brother lives on Crete — is quietly aligning with the West and
+training his son and heir Theodore to continue that course when he rules.
+
+In northern Italy, the Byzantine vassal Principality of Ravenna enjoys broad
+autonomy and wages a fierce religious and territorial rivalry with the Papal
+States — each bent on complete dominance over the other. Carolingian control of
+Italy is weakening, and rising out of the vacuum are the Lombardy States: a
+league of Lombard duchies and principalities united under the King of the
+Lombards, threatening both Papal independence and Ravenna alike. In North Africa,
+the Vandal Kingdom has survived generations longer through negotiation and
+payments — but a mentally ill boy-king now sits on its throne, and his passing
+will bring the end of the Vandal Kingdom at Arab hands. (Iberia remains conquered
+by the Muslims, as in real history, and Arianism has been eradicated across
+Europe.)
+
+In the Eastern Mediterranean, tensions between Byzantium and the Abbasids stand
+on a razor's edge: the Arab expansion failed to capture Jerusalem, leaving
+Byzantium's vassal, the Kingdom of Jerusalem (Judea), intact — independent in
+practice, aligned with Constantinople in interest, though Byzantium holds little
+direct power over it. Byzantine sponsorship of rebellious activity in Armenia
+heightens tensions daily. One more war between Byzantium and the Abbasids could
+overturn the entire region.
+
+On the steppe and in the forests of the East, a fifty-year founding age has just
+closed. In the Crimea and Pontic steppe, the Islamized Cuman Khan nurses the
+memory of 815 and Rus' aid to Byzantium. North of him, the 7 consolidated Slavic
+tribes — led now by grizzled patriarchs in their seventies and eighties whose
+sons in their thirties stand ready to inherit — spent half a century wrestling
+with the man they raised up in 804: Prince Samovlad, called "Samov". Samov built
+churches, monasteries, royal markets at Kiev, Novgorod, Polotsk, and Smolensk,
+and a standardized professional army, subdued the Finnic tribes to tribute, saw
+his army cut to 40% and decentralized at the Council of Polotsk while gaining
+hereditary titles and 10% of the realm's lands around Kiev, and balanced Rome
+against Constantinople to his dying breath. Late in 853 he collapsed in his
+household and died — leaving Kiev's stone fortress 80% finished, his transport
+system unbuilt, and his Cuman war unlaunched. His 19-year-old son Alexis ascends
+on 2 January 854. This timeline culminates in that accession.
+
+[2] BUTTERFLY LEDGER — CHANGES vs. REAL-HISTORY BASELINE
+--------------------------------------------------------------------------------
+Seed every line below into world_simulation_and_butterfly_ledger. The world on
+2 Jan 854 is reconstructed from THIS ledger, not from real 9th-century history.
+
+ITALY & MEDITERRANEAN
+- REAL: Lombards conquer most of Italy; Byzantium keeps scattered coastal enclaves;
+  Crete falls to Andalusian exiles in the 820s. TIMELINE: Byzantine Italy and
+  Crete hold; Naples & Sicily are long-standing client duchies merged into a
+  Hellenized client Kingdom of Naples & Sicily (settlement of 853).
+- REAL: County of Malta caught in Byzantine/Arab churn. TIMELINE: Formerly vassal
+  to Sicily, Malta is directly annexed and integrated into the Byzantine Empire
+  in 853 after Naples's defeat.
+- REAL: No "King of Rome" claimant in Naples. TIMELINE: First King **Sergius I
+  of Naples & Sicily** proclaimed the kingdom, pushed Latinization, claimed a
+  Roman-legacy crown, and destroyed the Byzantine fleet before losing Naples in
+  853; he now lives **in Byzantine exile on Crete**. His brother **King Leo I**
+  rules Naples, publicly reversing Latinization while secretly aligning West and
+  training his son **Prince Theodore** to continue it.
+- REAL: Vandal Kingdom destroyed by Justinian in 534. TIMELINE: Survives on
+  diplomacy and tribute into the 850s — but a mentally ill boy-king is its
+  extinction timer: his passing triggers Arab conquest.
+
+LEVANT & FAITH
+- REAL: Jerusalem falls to the Caliphate in 637–638. TIMELINE: The Arab drive
+  for Jerusalem FAILED; a Byzantine vassal Kingdom of Jerusalem (Judea) survives,
+  de facto independent, aligned with Constantinople by shared interest.
+- REAL: Iberia conquered by Muslims. TIMELINE: Unchanged — Muslim Iberia stands.
+- REAL: Arianism lingers for centuries among Germanic kingdoms. TIMELINE:
+  Eradicated across Europe (and converted out at the Vandal court) well before 854.
+- REAL: Mid-9th-century Byzantine–Abbasid frontier warfare is localized.
+  TIMELINE: High-trigger cold war fueled by Byzantine sponsorship of Armenian
+  rebellions; one more major war could upend the entire Eastern Mediterranean.
+
+STEPPE
+- REAL: Khazars dominate the 9th-century steppe; Cumans arrive ~11th century.
+  TIMELINE: Cumans migrate early, destroy the Khazar Khaganate (~795–800), take
+  the Pontic-Caspian Steppe; after catastrophic defeat at Kiev (815), they
+  centralize and sedentarize on the Pontic steppe, then take Crimea from
+  Byzantium (~817–821) despite limited Rus' military/material support for the
+  Byzantines, reducing Constantinople to Crimean coastal cities. Current Khan
+  (son of the khan who died in 825) crushed clan revolts, converted to Islam,
+  rules from Crimea, and views the Rus' as prime rivals.
+
+FRANKIA & THE NORTH
+- REAL: Carolingian Empire partitions at Verdun (843). TIMELINE: Remains
+  nominally unified under one Frankish monarch in January 854, though control in
+  Italy is visibly weakening; Samov died believing the Franks still under one King.
+- REAL: Norse Varangians establish Rurikid rule over the Slavs (862). TIMELINE:
+  Norse expelled from Rus' land in 804 by Samovlad ("Samov"); no Rurikid dynasty
+  exists; Rus' is Slavic-ruled, Christian since 804, and actively encouraging
+  Polish tribal unification under Rus' leadership.
+
+RUS' REALM (PLAYER POLITY)
+- REAL: Pagan tribal patchwork in 854; Christianization in 988; city-named
+  Rurikid appanages later. TIMELINE: Seven consolidated Slavic tribes (named as
+  peoples, not cities — see [5]) under the nominal suzerainty of the Prince of
+  Kiev since 804. Prince **Samovlad I "Samov"** (r. 804–853) Christianized the
+  court (804) and state (Council of Polotsk), built markets in Kiev, Novgorod,
+  Polotsk, and Smolensk, reformed the army, took Finnic tribute, and won 10%
+  direct princely domain around Kiev plus hereditary succession. His 19-year-old
+  son **Prince Alexis** ascends on 2 January 854.
+
+[3] CONFIRMED CAMPAIGN SETUP PARAMETERS (t=0)
+--------------------------------------------------------------------------------
+1. HISTORICAL START DATE: **2 January 854 CE** (Winter, morning).
+2. SOVEREIGN POLITY: **Principality of Kiev — head of the Rus' Realm compact.**
+   Independent; no external overlord. (The 7 tribal lands stand under the
+   Prince's nominal suzerainty per the Council of Kiev and Council of Polotsk
+   compacts — the player IS the sovereign head, so base-engine scope applies;
+   DLC_01 is NOT required.)
+3. RULER SELECTION: **Prince Alexis** (see [4]). origin_type: HISTORICAL —
+   historical to THIS alternate timeline's own past, per [0]–[2].
+4. ENGINE SETTINGS: Confirmed at engine defaults — see [8].
+
+BOOT: Write the single save file per 11_setup_saves_and_continuity/03
+(canonical path `./saves/historia_save.txt`, or schema naming
+`historia_save_kiev_854.txt`), partition SECTION A / SECTION B, seed [2] into
+world_simulation_and_butterfly_ledger, then open Turn 1 with a long opening
+scene: 19-year-old Alexis in the palace above Kiev on the winter morning of his
+accession, the Dnieper locked in ice below, the 80%-finished stone detinets
+rising on the hill, Bishop Anastasius beside the throne, and the 7 aged tribal
+leaders (in their seventies and eighties, flanked by their thirty-something sons
+and heirs) assembled to acclaim Samov's son.
+
+[4] PLAYABLE RULER — PRINCE ALEXIS OF KIEV (EMBODIED PROFILE)
+--------------------------------------------------------------------------------
+ruler_name_and_title: **Prince Alexis of Kiev** (baptized Alexios), Sovereign
+    Prince of Kiev, nominal Head of the Rus' Realm
+origin_type: HISTORICAL (Alternate-Timeline Baseline)
+age_and_birth: Age 19 (born 834 CE)
+physical_location: The princely palace above the Dnieper, Kiev (Winter, 2 Jan 854)
+felt_health_and_composure: Young, hale, sharp-eyed; composed in public but newly
+    bereaved — his father Prince Samovlad "Samov" collapsed in his household and
+    died in late 853, only weeks ago. Every old chief in the hall knew his father
+    for fifty years and measures the boy against him.
+known_traits_and_reputation: Raised at Samov's knee and tutored by Bishop
+    Anastasius (see [5]); conversant in both Greek Eastern and Latin Western
+    diplomacy; inherits his father's strict policy of encouraging both Rome and
+    Constantinople without choosing either. Capable, literate, untested in war;
+    hemmed in by the Council of Polotsk compact.
+designated_successor: NONE — Alexis is unmarried and childless at accession
+    (see [9] item 8). The Polotsk hereditary law has never yet been tested by a
+    childless Prince's death.
+family_and_household:
+  - Father: **Prince Samovlad I, called "Samov"** (r. 804–853, d. late 853, in
+    his mid-seventies) — expelled the Norse (804), presided at the Council of
+    Kiev, defeated the Cumans at Kiev (815), built churches, monasteries, and the
+    four great markets, forged the professional army, subdued the Finnic tribes,
+    and died with Kiev's stone fortress 80% finished, his transport network
+    unbuilt, and his Cuman campaign unlaunched.
+  - Mother: **Dowager Princess Milena** (daughter of **Gostomysl**, leader of
+    the northern **Illmen** tribe; sister of the Illmen heir **Vysheslav**).
+  - Maternal grandfather: **Gostomysl** (age 78), Leader of the **Illmen** tribe
+    — Samov's old contemporary from 804, still ruling in the north.
+  - Maternal uncle: **Vysheslav** (age 37), son and designated successor of
+    Gostomysl as leader of the **Illmen** — the northern succession passes to
+    Vysheslav, not to Alexis.
+regency_or_exile_status: SOVEREIGN_ACTIVE from 2 January 854 (acclaimed under the
+    hereditary settlement of the Council of Polotsk).
+
+OPENING STAKES (Turn 1 outliner seeds): Kiev's stone detinets at 80% completion;
+planned transportation system unbuilt; planned Cuman campaign unlaunched;
+princely standing army capped at 40% (~3,000) and decentralized; seven tribal
+leaders in their 70s–80s about to give way over the coming years to seven
+ambitious sons in their 30s; higher taxes on still-large pagan populations; the
+Islamized Cuman Khan in Crimea; Samov's Polish unification policy in the west;
+delicate balance among Franks, Rome, and Byzantium; no wife and no heir.
+
+[5] THE RUS' REALM — THE SEVEN TRIBES, LAWS, CHURCH AND ARMY (t=0)
+--------------------------------------------------------------------------------
+THE SEVEN CONSOLIDATED TRIBES AT t=0:
+The tribes bear ancient Slavic tribal names — NOT city names — and their lands do
+NOT correspond to the four royal market towns Samov built (Kiev, Novgorod,
+Polotsk, Smolensk). As of 2 January 854, **every one of the 7 tribal leaders is
+in his 70s or 80s** (the long-lived founding generation of 804 and the Council of
+Polotsk), and **every one of their sons and hereditary successors is in his 30s**
+— meaning a realm-wide generational handover is imminent early in Alexis's reign:
+
+1. **Illmen** (The North — Lake Ilmen, Volkhov River, and Ladoga basin; the
+   northern market town of Novgorod lies within their land):
+   - *Leader:* **Gostomysl** (age 78; Samov's contemporary and Alexis's maternal
+     grandfather)
+   - *Son & Successor:* **Vysheslav** (age 37; Alexis's maternal uncle — his
+     hereditary claim keeps the Illmen leadership separate from Kiev)
+2. **Krivichi** (Northwest & Upper-River Portages — headwaters of the Western
+   Dvina and Upper Dnieper; *both* market towns of Polotsk and Smolensk sit
+   within vast Krivichi territory):
+   - *Leader:* **Vseslav** (age 81; hosted the Council of Polotsk that curbed
+     Samov's army and codified the realm's constitution)
+   - *Son & Successor:* **Iziaslav** (age 39)
+3. **Dregovichi** (West-Central Woodlands & Marshes — between the Pripyat and
+   the upper Berezina/Neman basins):
+   - *Leader:* **Mstislav** (age 75)
+   - *Son & Successor:* **Prokop** (age 34)
+4. **Dulebes** (Western Frontier — Western Bug and upper Dniester riverlands,
+   bordering the Polish tribes and fronting Samov's western Slavic policy):
+   - *Leader:* **Vladislav** (age 73)
+   - *Son & Successor:* **Rostislav** (age 33)
+5. **Drevlians** (Right-Bank Deep Forests — south of the Pripyat and west of
+   Kiev's princely domain):
+   - *Leader:* **Mal** (age 83; oldest living veteran of the 804 expulsion of the
+     Norse)
+   - *Son & Successor:* **Svetozar** (age 38)
+6. **Severians** (Left-Bank Riverlands — Desna, Seym, and Sula basins east and
+   southeast of Kiev, watching the Pontic steppe approaches):
+   - *Leader:* **Borislav** (age 76; veteran of the 815 defense against the
+     Cumans)
+   - *Son & Successor:* **Miroslav** (age 35)
+7. **Vyatichi** (Far-Eastern Forests — Oka and upper Don basins; the most
+   heavily pagan of the seven tribes and sharpest flashpoint for pagan taxes):
+   - *Leader:* **Svetomir** (age 72)
+   - *Son & Successor:* **Ratibor** (age 32)
+
+THE PRINCE'S DIRECT DOMAIN (10%):
+Before the Council of Polotsk, the Prince owned 100% of Rus' in theory and 0% in
+practice. Polotsk granted the Prince **10% of all lands of the realm** as his
+direct domain: **the lands surrounding Kiev** — both banks of the middle Dnieper
+around Kiev, the hill city and harbor, Vyshgorod, surrounding agricultural
+hundreds, and the southern river approaches facing the steppe.
+
+MARKETS, LAWS & INSTITUTIONS (Council of Kiev 804 + Council of Polotsk):
+- **Samov's Four Great Markets:** Built by Samov at **Kiev, Novgorod, Polotsk,
+  and Smolensk** along the river trade arteries (cutting across tribal borders:
+  Kiev in the Prince's domain, Novgorod in Illmen land, both Polotsk and
+  Smolensk in Krivichi land, none in the other five tribal territories), paired
+  with churches and monasteries across the realm.
+- **Hereditary Titles:** Titles of the Prince of Kiev AND of the 7 tribal
+  leaders are hereditary (codified at Polotsk, making both Alexis's accession
+  and the 30-something tribal sons' succession lawful).
+- **Defined Division of Powers:** Codified split among the Prince, the 7 tribal
+  leaders, and lesser titled offices; actual day-to-day internal power in the
+  tribal lands rests with the 7 leaders.
+- **Common Currency:** Unified realm coinage — the **silver grivna** (adopted at
+  Polotsk).
+- **Taxation & Religion:** Biblical law foundation and **Byzantine-modeled tax
+  collection** (since 804); **Christianity formally adopted as state religion**
+  at Polotsk, accompanied by **increased taxes on pagan populations**. Samov
+  refused to choose between Latin West and Greek East, encouraging both rites.
+
+CHURCH & COURT FIGURES:
+- **Bishop Anastasius** — Born in Ravenna; moved young to Rome with his parents;
+  served in Rome as deacon and priest; after his parents' deaths and secular
+  troubles, returned to Ravenna, entered Constantinople's service, and was sent
+  as missionary to convert the Rus' in 804. Unofficial historian and chronicler
+  of Samov's reign; **consecrated Bishop by BOTH Constantinople and Rome**. Now
+  elder statesman (~70s) at Alexis's side in Kiev.
+- **Priest Leo** (the Bishop's son) — Educated in **both Constantinople and
+  Rome**, ordained a priest, currently **traveling back from Rome to Kiev** at
+  t=0 (seed into `[B4]` in-transit queue; CE travel speed governs arrival).
+
+RUS' MILITARY & FORTIFICATIONS:
+- **Princely Standing Army (~3,000, reduced to 40%):** Samov reformed the Rus'
+  host from experience-based warbands into a standardized, semi-permanent
+  professional force under Byzantine influence (~7,500 at peak). Alarmed at his
+  growing power, the 7 leaders at the Council of Polotsk **cut his standing army
+  to 40% (~3,000 men)**, **decentralized command**, and **replaced Byzantine
+  military influence with Frankish, German, and Italian doctrines and drill**.
+- **Tribal Levies (~10,000–14,000 full muster):** Controlled by the 7 tribal
+  leaders; require council backing for offensive campaigns.
+- **Fortifications:** Extensive wooden fortifications (proven at the 815 Battle
+  of Kiev, where the Cuman army was wiped out), plus **Samov's stone
+  fortification (detinets) in Kiev — 80% complete** at his death.
+- **Northern Tribute & Western Diplomacy:** Subdued **Finnic tribes** pay regular
+  tribute; active diplomacy promotes **unification of the Polish tribes under
+  Rus' leadership** while keeping warm ties with the Franks, Rome, and Byzantium.
+
+[6] SPOTLIGHTED SOVEREIGN RULERS ON 2 JANUARY 854 (OR CHOOSE ANY SOVEREIGN)
+--------------------------------------------------------------------------------
+1. **Prince Alexis of Kiev** (*Principality of Kiev / Rus' Realm*, Age 19 · Seat: Kiev)
+   - *Tech Level:* 10 · *Regime:* Hereditary Princely Monarchy under the Seven-Tribe Compact (Christian)
+   - *Situation:* Ascends at 19 over Kiev's 10% princely domain while 7 tribal
+     patriarchs in their 70s–80s (and their 30-something heirs behind them) hold
+     the tribes; army capped at 40% and re-drilled on Western lines; Kiev's stone
+     fortress 80% built; transport plan and Cuman war unfinished; balancing Latin
+     West and Greek East with no heir of his own.
+2. **Basileus Michael III (age 13, turning 14 on 10 January) under Regent
+   Empress Theodora and Caesar Bardas** (*Byzantine Empire*, Seat: Constantinople)
+   - *Tech Level:* 12 · *Regime:* Thematic Imperial Autocracy (Regency Court)
+   - *Situation:* Resurgent in Italy after annexing Malta, exiling deposed King
+     Sergius I to Crete, and placing Sergius's brother Leo I on Naples's throne —
+     yet the imperial fleet had to be rebuilt from scratch after Naples destroyed
+     it, inland Crimea remains in Cuman hands despite earlier Rus' help, and
+     sponsoring Armenian rebels pushes the Abbasid Caliphate toward total war.
+3. **Caliph al-Mutawakkil (age ~33)** (*Abbasid Caliphate*, Seat: Samarra)
+   - *Tech Level:* 12 · *Regime:* Caliphal Bureaucratic Empire
+   - *Situation:* Jerusalem's survival as a Christian kingdom remains an ancient
+     provocation, sharpened daily by Byzantine-backed unrest in Armenia; one
+     border war could reshape the entire Levant, while North Africa watches the
+     dying Vandal boy-king.
+4. **Emperor Lothair I (age 58)** (*Carolingian Empire*, Seat: Aachen / Italian
+   progress)
+   - *Tech Level:* 11 · *Regime:* Carolingian Imperial Monarchy (Nominally Unified)
+   - *Situation:* Still the sole nominal sovereign of the unpartitioned Frankish
+     realm — as Samov believed until his death — yet imperial authority in
+     northern Italy is slipping fast before the rising Lombard League.
+5. **Pope Leo IV (age ~50s)** (*Papal States*, Seat: Rome)
+   - *Tech Level:* 11 · *Regime:* Papal Theocracy
+   - *Situation:* Locked in uncompromising religious and territorial struggle for
+     supremacy against Byzantine-aligned Ravenna, menaced from the north by the
+     Lombard League, quietly courting both Rus' Latin sympathies and Naples's
+     hidden westward turn.
+6. **Prince Christophoros (age ~52)** (*Principality of Ravenna*, autonomous
+   Byzantine vassal · Seat: Ravenna)
+   - *Tech Level:* 11 · *Regime:* Autonomous Byzantine Client Principality
+   - *Situation:* Wields broad autonomy from Constantinople to pursue total
+     religious and territorial dominance over the Papal States, even as the
+     Lombard League threatens to crush Ravenna and Rome alike.
+7. **King Desiderius II (age ~45)** (*Lombardy States*, King of the Lombards over
+   a united league of duchies and principalities · Seat: Pavia)
+   - *Tech Level:* 11 · *Regime:* Royal-Led League of Lombard Duchies & Principalities
+   - *Situation:* Exploiting weakening Carolingian grip to forge Lombard unity
+     and press south against both Ravenna and Papal independence.
+8. **King Leo I of Naples and Sicily (age ~46), with heir Prince Theodore
+   (age 19)** (*Kingdom of Naples & Sicily*, Byzantine client · Seat: Naples)
+   - *Tech Level:* 11 · *Regime:* Re-Integrated Byzantine Client Kingdom
+   - *Situation:* Placed on the throne by Byzantium in 853 after his elder
+     brother **King Sergius I** was overthrown and **exiled to Crete** (and Malta
+     annexed). Publicly reverses Sergius's Latinization and accepts tighter
+     imperial integration; privately aligns with the West and trains 19-year-old
+     Theodore to carry that secret course forward — knowing Constantinople still
+     holds Sergius alive on Crete.
+9. **King Constantine II of Jerusalem (age ~35)** (*Kingdom of Jerusalem /
+   Judea*, de facto independent Byzantine vassal · Seat: Jerusalem)
+   - *Tech Level:* 11 · *Regime:* Autonomous Christian Vassal Monarchy
+   - *Situation:* Governs Judea independently while aligning with Byzantine
+     strategic interests; sits squarely on the fault line if Byzantine–Abbasid
+     proxy strife in Armenia ignites a Levantine war.
+10. **King Hilderic III (age ~12, mentally ill)** (*Vandal Kingdom*, Seat: Carthage)
+    - *Tech Level:* 10 · *Regime:* Nicene-Converted Vandal Monarchy in Regency Crisis
+    - *Situation:* Centuries of Vandal survival by tribute and negotiation hang
+      on the thread of a mentally ill child's life; his death means Arab
+      conquest and the final fall of Carthage's Germanic crown.
+11. **Khan Tash-Timur (age ~34, son of Khan Alp-Tar d. 825)** (*Cuman-Kipchak
+    Khanate*, Seat: Qirim, Crimea · Control: Pontic Steppe & Crimea)
+    - *Tech Level:* 9 · *Regime:* Islamized Centralizing Semi-Sedentary Khanate
+    - *Situation:* Inherited in 825, crushed clan rebellions, embraced Islam, and
+      rules from Crimea over the settled Pontic Cumans; views the Rus' — who
+      annihilated his father's army at Kiev in 815 and sent support to Byzantium
+      in the Crimean war — as his chief northern rival.
+
+[7] ACTIVE TENSIONS — NEAR-TERM CRISIS WATCHLIST (seed into A7/A5)
+--------------------------------------------------------------------------------
+- Generational turnover in Rus': all 7 tribal leaders are 72–83; as they die off,
+  seven 30-something sons inherit simultaneously under the untested hereditary
+  Polotsk compact — including Uncle Vysheslav in the **Illmen** north.
+- Unfinished legacy of Samov: Kiev's stone fortress at 80%, unbuilt transport
+  system, unlaunched Cuman war, standing army restricted to 40% (~3,000).
+- Pagan-tax unrest: increased taxes on pagan populations (sharpest among the
+  **Vyatichi** and deep forest districts).
+- Succession vulnerability in Kiev: 19-year-old Alexis is unmarried and without
+  an heir.
+- Cuman–Rus' rivalry: Islamized Crimean-based Khan Tash-Timur vs. Kiev.
+- Polish tribal unification under Rus' leadership & Finnic tribute enforcement.
+- Naples's double game & the Exile of Crete: King Leo I's secret Western pivot
+  and Prince Theodore's training while deposed **ex-King Sergius I** lives under
+  Byzantine guard on Crete.
+- Northern Italian three-way collision: Ravenna vs. Papal States for total
+  dominance while the Lombard League threatens both amid Carolingian retreat.
+- Byzantine–Abbasid powder keg: Armenian rebellions and the exposed Kingdom of
+  Jerusalem (Judea).
+- Vandal extinction clock: mentally ill boy-king Hilderic III in Carthage.
+- Priest Leo's return journey from Rome to Kiev (in transit at t=0).
+
+[8] ENGINE SETTINGS & DLC (PLAYER-CONFIRMED)
+--------------------------------------------------------------------------------
+narrative_mechanical_slider: NARRATIVE_FIRST_HYBRID (30)   [default]
+autosave_policy:            EVERY_TURN                    [default]
+ai_thinking_length:         STANDARD                      [default]
+distant_battle_control:     EMBODIED_STRICT               [default]
+ACTIVE_DLCS:                DLC_00_ARMS_OF_THE_WEST (ON — default); DLC_01
+                            SUBNATIONAL_RULERS OFF (not needed — playing the
+                            sovereign Prince of Kiev)
+custom_settings:            ironman_console_lock OFF (DLC_00 default)
+
+[9] INVENTED FILL-INS & ASSUMPTIONS LOG (transparency — adjustable anytime)
+--------------------------------------------------------------------------------
+User-confirmed corrections now locked into [0]–[7]:
+- Samov's full name: **Samovlad** (literally containing "Samov" as its shortened
+  form).
+- Tribal naming & generations: named as Slavic peoples (not cities), deliberately
+  distinct from Samov's four markets (Kiev, Novgorod, Polotsk, Smolensk), with
+  the northern tribe named **Illmen** alongside **Drevlians** and **Vyatichi**;
+  all 7 leaders are in their **70s–80s** and their sons/heirs in their **30s**
+  at 2 Jan 854.
+- First King of Naples & Sicily: given a name (**King Sergius I**) and his
+  canonical fate (**exiled to Crete** under Byzantine custody, implying Crete
+  remains Byzantine in this timeline).
+- Crimean war alignment: **Rus' gave limited support to Byzantium** against their
+  shared Cuman enemy (not to the Cumans).
+
+Remaining engine-invented details (still easy to swap on request):
+1. Four additional East Slavic tribal names to complete the 7 (**Krivichi,
+   Dregovichi, Dulebes, Severians**), plus the personal names and exact ages of
+   the 7 leaders (72–83) and their 7 sons/heirs (32–39).
+2. Family personal names: Dowager Princess **Milena** (daughter of **Gostomysl**
+   of the Illmen, sister of **Vysheslav**); Bishop **Anastasius** and his son
+   Priest **Leo**.
+3. Deposed Neapolitan king's specific given name **Sergius I**, his brother
+   **King Leo I** (~46), and nephew **Prince Theodore** (19).
+4. Foreign ruler names & ages: Ravenna's **Prince Christophoros** (~52), Lombard
+   **King Desiderius II** (~45), Jerusalem's **King Constantine II** (~35),
+   Vandal **King Hilderic III** (~12), Cuman **Khan Tash-Timur** (~34, son of
+   **Khan Alp-Tar** d. 825, seat **Qirim**); baseline incumbents kept for
+   Constantinople (**Michael III / Theodora / Bardas**), Samarra
+   (**al-Mutawakkil**), Frankia (**Lothair I**), and Rome (**Pope Leo IV**).
+5. Rus' troop numbers (~7,500 peak -> 40% = ~3,000 princely army; ~10,000–14,000
+   tribal levies), currency name (**silver grivna**), and calibrated dates for
+   Khazar fall (~795–800), Crimean war (~817–821), Council of Polotsk (~840),
+   and Neapolitan settlement (853).
+6. Alexis starts unmarried and childless at age 19 (open marriage diplomacy from
+   Turn 1).
+================================================================================
+END OF ALTERNATE-HISTORY START FILE — proceed to single-save creation & Turn 1.
+================================================================================
